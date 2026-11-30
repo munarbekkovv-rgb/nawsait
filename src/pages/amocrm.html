@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-type="service" data-radius="soft" data-buttons="arrow" data-motion data-page="text">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Внедрение и настройка amoCRM в Казахстане — Lotsman Analytics</title>
   <meta name="description" content="Настроим amoCRM под ваш отдел продаж за 7 рабочих дней: воронки, WhatsApp и Instagram в CRM, роботы и задачи, ИИ-ассистент, отчёты в Telegram. Работаем онлайн по всему Казахстану.">
   <meta property="og:title" content="Внедрение amoCRM в Казахстане за 7 рабочих дней">
@@ -38,20 +38,19 @@
 <body>
 {{inc:header}}
 
-<main id="main">
-  <section class="hero page-hero">
-    {{ray}}
+<main id="top">
+  <section class="page-hero">
     <div class="wrap">
       <div class="hero-copy">
-        <nav class="crumbs enter" style="--d: 0" aria-label="Навигация"><a href="/">Главная</a><span aria-hidden="true">/</span><span>Внедрение amoCRM</span></nav>
-        <span class="eyebrow enter" style="--d: 0">amoCRM для бизнеса в Казахстане</span>
-        <h1 class="enter" style="--d: 1">Внедрение amoCRM <em>за 7&nbsp;рабочих&nbsp;дней</em></h1>
-        <p class="lead enter" style="--d: 2">Настроим amoCRM под ваш процесс продаж: заявки из WhatsApp, Instagram и с сайта попадают в CRM, менеджеры получают задачи, а руководитель видит воронку и потери. Работаем онлайн с компаниями по всему Казахстану — из Алматы, Астаны, Шымкента и других городов.</p>
-        <div class="hero-actions enter" style="--d: 3">
-          <a class="btn btn-primary btn-shine" href="{{walink:Здравствуйте! Хочу внедрить amoCRM}}" target="_blank" rel="noopener">{{wa}} Обсудить внедрение amoCRM</a>
-          <a class="btn btn-ghost" href="/#check">Бесплатная проверка продаж</a>
+        <nav class="crumbs" aria-label="Навигация"><a href="/">Главная</a><span aria-hidden="true">/</span><span>Внедрение amoCRM</span></nav>
+        <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>amoCRM для бизнеса в Казахстане</p>
+        <h1>Внедрение amoCRM <span class="muted">за 7&nbsp;рабочих&nbsp;дней</span></h1>
+        <p class="t-lead">Настроим amoCRM под ваш процесс продаж: заявки из WhatsApp, Instagram и с сайта попадают в CRM, менеджеры получают задачи, а руководитель видит воронку и потери. Работаем онлайн с компаниями по всему Казахстану — из Алматы, Астаны, Шымкента и других городов.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="{{walink:Здравствуйте! Хочу внедрить amoCRM}}" target="_blank" rel="noopener">Обсудить внедрение amoCRM</a>
+          <a class="btn btn--secondary" href="/#check">Бесплатная проверка продаж</a>
         </div>
-        <ul class="trust enter" style="--d: 4">
+        <ul class="trust">
           <li>{{i:check:16}} Срок и гарантии в договоре</li>
           <li>{{i:check:16}} Ничего не удаляем в CRM</li>
           <li>{{i:check:16}} Обучаем команду</li>
@@ -62,38 +61,37 @@
 
   <section class="section" id="what" aria-labelledby="what-title">
     <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow">Что входит</span>
+      <div class="section-head">
         <h2 id="what-title">Что мы настраиваем в amoCRM</h2>
         <p>Не «ставим CRM», а собираем систему продаж: каждая заявка попадает в amoCRM, у неё есть ответственный и следующий шаг.</p>
       </div>
-      <div class="grid grid-3" data-stagger>
-        <article class="card" data-reveal>
+      <div class="grid grid-3">
+        <article class="card">
           <div class="icon">{{i:square-kanban}}</div>
           <h3>Воронки под ваш процесс</h3>
           <p>Этапы сделки повторяют реальный путь клиента от заявки до оплаты. Добавляем нужные поля, причины отказа и обязательные задачи.</p>
         </article>
-        <article class="card" data-reveal>
+        <article class="card">
           <div class="icon">{{i:message-circle}}</div>
           <h3>WhatsApp и Instagram в amoCRM</h3>
           <p>Подключаем мессенджеры через Wazzup: каждое обращение сразу становится сделкой, переписка хранится в карточке клиента. <a href="/whatsapp-crm/">Подробнее</a></p>
         </article>
-        <article class="card" data-reveal>
+        <article class="card">
           <div class="icon">{{i:workflow}}</div>
           <h3>Роботы и задачи</h3>
           <p>Задача «ответить за 5 минут», напоминание о дожиме через сутки, перевод сделок между этапами — рутину делает CRM, а не менеджер.</p>
         </article>
-        <article class="card" data-reveal>
+        <article class="card">
           <div class="icon">{{i:phone-call}}</div>
           <h3>Заявки с сайта и звонки</h3>
           <p>Формы сайта и звонки попадают в amoCRM автоматически. Телефонию подключаем через Sipuni.</p>
         </article>
-        <article class="card" data-reveal>
+        <article class="card">
           <div class="icon">{{i:bot}}</div>
           <h3>ИИ-ассистент</h3>
           <p>Отвечает клиентам в WhatsApp и Instagram, уточняет задачу и передаёт менеджеру готовую заявку. Честно говорит, что он ИИ-ассистент.</p>
         </article>
-        <article class="card" data-reveal>
+        <article class="card">
           <div class="icon">{{i:graduation-cap}}</div>
           <h3>Перенос базы и обучение</h3>
           <p>Переносим клиентов из Excel или другой системы, учим менеджеров работать в amoCRM и проверяем тестовой заявкой, что каждый справляется.</p>
@@ -102,14 +100,13 @@
     </div>
   </section>
 
-  <section class="section alt" id="signs" aria-labelledby="signs-title">
+  <section class="section ground-surface" id="signs" aria-labelledby="signs-title">
     <div class="wrap two-col">
-      <div data-reveal>
-        <span class="eyebrow">Когда пора</span>
+      <div>
         <h2 id="signs-title">Признаки, что вам нужна amoCRM</h2>
         <p class="muted-lead">Если узнали свою компанию хотя бы в двух пунктах — заявки уже теряются.</p>
       </div>
-      <ul class="checks checks-lg" data-reveal>
+      <ul class="checks checks-lg">
         <li>Заявки приходят в WhatsApp, Instagram и на сайт, и их трудно собрать в одном месте</li>
         <li>На заявки отвечают два и больше менеджера</li>
         <li>Вы не знаете, сколько заявок теряется и на каком этапе</li>
@@ -122,31 +119,29 @@
 
   <section class="section" id="mistakes" aria-labelledby="mistakes-title">
     <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow">Опыт внедрений</span>
+      <div class="section-head">
         <h2 id="mistakes-title">Частые ошибки при настройке amoCRM</h2>
         <p>Из-за них CRM превращается в ещё одну таблицу, которую никто не заполняет. Каждый пункт мы закрываем при внедрении.</p>
       </div>
-      <ol class="numbered" data-stagger>
-        <li data-reveal><h3>Воронка из шаблона</h3><p>Этапы не совпадают с вашим процессом, и менеджеры двигают сделки «как получится».</p></li>
-        <li data-reveal><h3>Мессенджеры не подключены</h3><p>Переписка остаётся в телефонах, а CRM заполняют вручную и с опозданием.</p></li>
-        <li data-reveal><h3>Нет обязательных задач</h3><p>Сделки неделями висят без следующего шага, и клиент уходит к конкуренту.</p></li>
-        <li data-reveal><h3>Нет причин отказа</h3><p>Непонятно, почему теряются клиенты и что исправлять в первую очередь.</p></li>
-        <li data-reveal><h3>Команду не обучили</h3><p>CRM ведут «для галочки», и через месяц все возвращаются в WhatsApp.</p></li>
+      <ol class="numbered">
+        <li><h3>Воронка из шаблона</h3><p>Этапы не совпадают с вашим процессом, и менеджеры двигают сделки «как получится».</p></li>
+        <li><h3>Мессенджеры не подключены</h3><p>Переписка остаётся в телефонах, а CRM заполняют вручную и с опозданием.</p></li>
+        <li><h3>Нет обязательных задач</h3><p>Сделки неделями висят без следующего шага, и клиент уходит к конкуренту.</p></li>
+        <li><h3>Нет причин отказа</h3><p>Непонятно, почему теряются клиенты и что исправлять в первую очередь.</p></li>
+        <li><h3>Команду не обучили</h3><p>CRM ведут «для галочки», и через месяц все возвращаются в WhatsApp.</p></li>
       </ol>
-      <p class="muted-note" data-reveal>Через 30 дней после запуска повторяем «Карту утечек» и сравниваем результат с первой проверкой.</p>
+      <p class="muted-note">Через 30 дней после запуска повторяем «Карту утечек» и сравниваем результат с первой проверкой.</p>
     </div>
   </section>
 
-  <section class="section alt" id="packages" aria-labelledby="packages-title">
+  <section class="section ground-surface" id="packages" aria-labelledby="packages-title">
     <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow">Пакеты</span>
+      <div class="section-head">
         <h2 id="packages-title">Два формата внедрения amoCRM</h2>
         <p>Срок, состав и гарантии фиксируем в договоре. Стоимость для вашей задачи назовём в WhatsApp.</p>
       </div>
-      <div class="plans plans-2" data-stagger>
-        <article class="card plan" data-reveal>
+      <div class="plans plans-2">
+        <article class="card plan">
           <div>
             <h3>Лоцман Лайт</h3>
             <p class="sub">Быстрый старт для небольшой команды</p>
@@ -159,10 +154,9 @@
             <li>Перенос базы до 1 000 контактов</li>
             <li>Обучение команды — 60 минут, поддержка 14 дней</li>
           </ul>
-          <a class="btn btn-line" href="{{walink:Здравствуйте! Хочу узнать стоимость «Лоцман Лайт»}}" target="_blank" rel="noopener">Узнать стоимость</a>
+          <a class="btn btn--secondary" href="{{walink:Здравствуйте! Хочу узнать стоимость «Лоцман Лайт»}}" target="_blank" rel="noopener">Узнать стоимость</a>
         </article>
-        <article class="card plan featured" data-reveal>
-          {{ray}}
+        <article class="card plan featured">
           <span class="badge">Рекомендуем</span>
           <div>
             <h3>Лоцман 7</h3>
@@ -176,54 +170,51 @@
             <li>Перенос базы до 5 000 контактов</li>
             <li>Первый месяц сопровождения и три гарантии в договоре</li>
           </ul>
-          <a class="btn btn-primary btn-shine" href="{{walink:Здравствуйте! Хочу узнать стоимость «Лоцман 7» для amoCRM}}" target="_blank" rel="noopener">{{wa}} Узнать стоимость</a>
+          <a class="btn btn--primary" href="{{walink:Здравствуйте! Хочу узнать стоимость «Лоцман 7» для amoCRM}}" target="_blank" rel="noopener">Узнать стоимость</a>
         </article>
       </div>
-      <p class="muted-note" data-reveal>Лицензия amoCRM оплачивается отдельно по тарифам amoCRM, 100% до заказа. Подскажем, какой тариф нужен под число ваших пользователей. <a href="/#packages">Все пакеты и гарантии</a></p>
+      <p class="muted-note">Лицензия amoCRM оплачивается отдельно по тарифам amoCRM, 100% до заказа. Подскажем, какой тариф нужен под число ваших пользователей. <a href="/#pricing">Все пакеты и гарантии</a></p>
     </div>
   </section>
 
   <section class="section" id="faq" aria-labelledby="faq-title">
     <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow">Вопросы и ответы</span>
+      <div class="section-head">
         <h2 id="faq-title">Вопросы о внедрении amoCRM</h2>
       </div>
-      <div class="faq" data-stagger>
-        <details data-reveal>
+      <div class="faq">
+        <details>
           <summary>Сколько времени занимает внедрение amoCRM?</summary>
           <p>По пакету «Лоцман 7» — 7 рабочих дней с момента, когда от вас получены все материалы для настройки. «Лоцман Лайт» — 3 рабочих дня. Срок записываем в договор.</p>
         </details>
-        <details data-reveal>
+        <details>
           <summary>Сколько стоит внедрение amoCRM?</summary>
           <p>Стоимость зависит от пакета и вашей задачи, её фиксируем в договоре до начала работ. Лицензия amoCRM оплачивается отдельно по тарифам amoCRM. Напишите нам в WhatsApp — менеджер назовёт стоимость.</p>
         </details>
-        <details data-reveal>
+        <details>
           <summary>Можно ли подключить WhatsApp к amoCRM?</summary>
           <p>Да. Подключаем WhatsApp и Instagram через Wazzup: сообщения клиентов сразу попадают в amoCRM, менеджеры отвечают из карточки сделки, а переписка остаётся у компании.</p>
         </details>
-        <details data-reveal>
+        <details>
           <summary>У нас уже есть amoCRM, но ею никто не пользуется. Что делать?</summary>
           <p>Начните с бесплатного «Техосмотра CRM»: проверим, как отвечает отдел продаж и как используется amoCRM, и покажем, что исправить. Доступ к CRM нужен только на чтение — мы ничего не меняем.</p>
         </details>
-        <details data-reveal>
+        <details>
           <summary>Перенесёте ли вы нашу базу клиентов?</summary>
           <p>Да. В пакете «Лоцман 7» переносим до 5 000 контактов, в «Лоцман Лайт» — до 1 000. Источник — Excel или другая система.</p>
         </details>
-        <details data-reveal>
+        <details>
           <summary>Вы работаете только в Алматы?</summary>
           <p>Нет, работаем онлайн по всему Казахстану: встречи проходят в Zoom, рабочая группа проекта — в Telegram.</p>
         </details>
       </div>
-      <p class="link-row" data-reveal>Ещё по теме: <a href="/bitrix24/">Внедрение Битрикс24</a> · <a href="/amocrm-ili-bitrix24/">amoCRM или Битрикс24</a> · <a href="/whatsapp-crm/">WhatsApp в CRM</a> · <a href="/crm/">Как подключить CRM</a></p>
+      <p class="link-row">Ещё по теме: <a href="/bitrix24/">Внедрение Битрикс24</a> · <a href="/amocrm-ili-bitrix24/">amoCRM или Битрикс24</a> · <a href="/whatsapp-crm/">WhatsApp в CRM</a> · <a href="/crm/">Как подключить CRM</a></p>
     </div>
   </section>
 
-  {{inc:cta}}
 </main>
 
 {{inc:footer}}
 
-{{inc:mcta}}
 </body>
 </html>

@@ -1,139 +1,18 @@
-// Lotsman Analytics: меню, анимации при прокрутке, счётчики, калькулятор потерь,
-// нижняя кнопка на телефоне. Подключается в <head>: сразу помечает страницу классом
-// .js (чтобы скрытые до появления блоки не мигали), остальное — после загрузки DOM.
+// Lotsman Analytics: калькулятор потерь на главной. Меню, шапку, мобильную кнопку и анимации
+// ведут скрипты дизайн-системы (assets/system.js, motion, layout); здесь только расчёт.
 (function () {
-  var root = document.documentElement;
-  root.classList.add("js");
+  "use strict";
 
   var PHONE = "77007759815";
-  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var hasIO = "IntersectionObserver" in window;
-
-  function onReady(fn) {
-    if (document.readyState !== "loading") fn();
-    else document.addEventListener("DOMContentLoaded", fn);
-  }
+  var CHECKS = [10000, 20000, 30000, 50000, 75000, 100000, 150000, 200000, 300000, 500000, 750000,
+    1000000, 1500000, 2000000, 3000000, 5000000];
 
   function fmt(n) {
-    return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ");
+    return Math.round(n).toLocaleString("ru-RU").replace(/ |\s/g, " ");
   }
 
   function waLink(text) {
     return "https://wa.me/" + PHONE + "?text=" + encodeURIComponent(text);
-  }
-
-  // Плавно меняет число в элементе от текущего значения к новому.
-  function tween(el, to, ms) {
-    var from = Number(el.getAttribute("data-value") || 0);
-    el.setAttribute("data-value", String(to));
-    if (reduce || from === to) {
-      el.textContent = fmt(to);
-      return;
-    }
-    var start = null;
-    function step(t) {
-      if (start === null) start = t;
-      var k = Math.min(1, (t - start) / ms);
-      var e = 1 - Math.pow(1 - k, 3);
-      el.textContent = fmt(from + (to - from) * e);
-      if (k < 1) requestAnimationFrame(step);
-    }
-    requestAnimationFrame(step);
-  }
-
-  function menu() {
-    var btn = document.querySelector(".menu-btn");
-    var nav = document.getElementById("mobile-nav");
-    if (!btn || !nav) return;
-    function set(open) {
-      nav.classList.toggle("open", open);
-      btn.setAttribute("aria-expanded", String(open));
-      btn.setAttribute("aria-label", open ? "Закрыть меню" : "Открыть меню");
-    }
-    btn.addEventListener("click", function () {
-      set(!nav.classList.contains("open"));
-    });
-    nav.addEventListener("click", function (e) {
-      if (e.target.closest("a")) set(false);
-    });
-    document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape") set(false);
-    });
-  }
-
-  function header() {
-    var h = document.querySelector(".header");
-    if (!h) return;
-    function update() {
-      h.classList.toggle("scrolled", window.scrollY > 8);
-    }
-    update();
-    window.addEventListener("scroll", update, { passive: true });
-  }
-
-  // Блоки с data-reveal появляются, когда доходят до экрана. Дети data-stagger — по очереди.
-  function reveal() {
-    var groups = document.querySelectorAll("[data-stagger]");
-    for (var g = 0; g < groups.length; g++) {
-      var kids = groups[g].querySelectorAll(":scope > [data-reveal]");
-      for (var k = 0; k < kids.length; k++) kids[k].style.setProperty("--i", String(k % 4));
-    }
-    var els = document.querySelectorAll("[data-reveal]");
-    if (reduce || !hasIO) {
-      for (var i = 0; i < els.length; i++) els[i].classList.add("in");
-      return;
-    }
-    var io = new IntersectionObserver(
-      function (entries) {
-        entries.forEach(function (en) {
-          if (en.isIntersecting) {
-            en.target.classList.add("in");
-            io.unobserve(en.target);
-          }
-        });
-      },
-      { rootMargin: "0px 0px -8% 0px", threshold: 0.12 }
-    );
-    for (var j = 0; j < els.length; j++) io.observe(els[j]);
-    // Страховка для встроенных браузеров (Instagram, WhatsApp): всё, что уже на экране,
-    // показываем, даже если наблюдатель не сработал.
-    function sweep() {
-      var h = window.innerHeight;
-      for (var n = 0; n < els.length; n++) {
-        if (els[n].classList.contains("in")) continue;
-        var r = els[n].getBoundingClientRect();
-        if (r.top < h && r.bottom > 0) els[n].classList.add("in");
-      }
-    }
-    setTimeout(sweep, 1500);
-    var t = null;
-    window.addEventListener(
-      "scroll",
-      function () {
-        clearTimeout(t);
-        t = setTimeout(sweep, 400);
-      },
-      { passive: true }
-    );
-  }
-
-  // Числа на первом экране считаются от нуля, когда видны.
-  function counters() {
-    var els = document.querySelectorAll("[data-count]");
-    if (!els.length || reduce || !hasIO) return;
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (!en.isIntersecting) return;
-        io.unobserve(en.target);
-        var el = en.target;
-        el.setAttribute("data-value", "0");
-        el.textContent = "0";
-        setTimeout(function () {
-          tween(el, Number(el.getAttribute("data-count")), 1200);
-        }, 700);
-      });
-    });
-    for (var i = 0; i < els.length; i++) io.observe(els[i]);
   }
 
   function calc() {
@@ -142,18 +21,28 @@
     var loss = document.getElementById("c-loss");
     var conv = document.getElementById("c-conv");
     var check = document.getElementById("c-check");
-    var CHECKS = [10000, 20000, 30000, 50000, 75000, 100000, 150000, 200000, 300000, 500000, 750000,
-      1000000, 1500000, 2000000, 3000000, 5000000];
-    var month = document.getElementById("c-month");
-    var year = document.getElementById("c-year");
-    var lost = document.getElementById("c-lost");
+    var inputs = [leads, loss, conv, check];
     var cta = document.getElementById("c-cta");
-    month.setAttribute("data-value", "400000");
-    year.setAttribute("data-value", "4800000");
 
     function fill(input) {
       var p = ((input.value - input.min) / (input.max - input.min)) * 100;
       input.style.setProperty("--p", p + "%");
+    }
+
+    var dots = document.getElementById("c-dots");
+    var NS = "http://www.w3.org/2000/svg";
+    var cells = [];
+    if (dots) {
+      for (var i = 0; i < 100; i++) {
+        var r = document.createElementNS(NS, "rect");
+        r.setAttribute("x", (i % 20) * 15 + 1);
+        r.setAttribute("y", Math.floor(i / 20) * 12 + 1);
+        r.setAttribute("width", 12);
+        r.setAttribute("height", 9);
+        r.setAttribute("rx", 2);
+        dots.appendChild(r);
+        cells.push(r);
+      }
     }
 
     function update() {
@@ -166,61 +55,25 @@
       document.getElementById("o-leads").textContent = fmt(l);
       document.getElementById("o-loss").textContent = lp + "%";
       document.getElementById("o-conv").textContent = cp + "%";
-      document.getElementById("o-check").textContent = fmt(ch) + " ₸";
-      lost.textContent = fmt(lostLeads);
-      tween(month, Math.round(sum / 1000) * 1000, 450);
-      tween(year, Math.round((sum * 12) / 1000) * 1000, 450);
+      document.getElementById("o-check").textContent = fmt(ch) + " ₸";
+      document.getElementById("c-lost").textContent = fmt(lostLeads);
+      document.getElementById("c-month").textContent = fmt(Math.round(sum / 1000) * 1000);
+      document.getElementById("c-year").textContent = fmt(Math.round((sum * 12) / 1000) * 1000);
       cta.href = waLink(
         "Здравствуйте! Хочу бесплатную проверку отдела продаж. У нас примерно " + fmt(l) +
           " заявок в месяц, средний чек около " + fmt(ch) + " ₸."
       );
-      [leads, loss, conv, check].forEach(fill);
+      cells.forEach(function (c, i) { c.classList.toggle("is-lost", i < lp); });
+      if (dots) dots.setAttribute("aria-label", lp + " из 100 заявок теряются");
+      inputs.forEach(fill);
     }
 
-    [leads, loss, conv, check].forEach(function (el) {
+    inputs.forEach(function (el) {
       el.addEventListener("input", update);
     });
     update();
   }
 
-  // Нижняя кнопка на телефоне: появляется после первого экрана, прячется у контактов и подвала,
-  // чтобы не закрывать реквизиты.
-  function mobileCta() {
-    var bar = document.getElementById("mcta");
-    var hero = document.querySelector(".hero");
-    if (!bar || !hero || !hasIO) return;
-    var heroVisible = true;
-    var endVisible = false;
-    function update() {
-      bar.classList.toggle("show", !heroVisible && !endVisible);
-    }
-    new IntersectionObserver(function (entries) {
-      heroVisible = entries[0].isIntersecting;
-      update();
-    }).observe(hero);
-    var ends = [document.getElementById("contacts"), document.querySelector(".footer")].filter(Boolean);
-    var seen = new Map();
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        seen.set(en.target, en.isIntersecting);
-      });
-      endVisible = false;
-      seen.forEach(function (v) {
-        if (v) endVisible = true;
-      });
-      update();
-    });
-    ends.forEach(function (el) {
-      io.observe(el);
-    });
-  }
-
-  onReady(function () {
-    menu();
-    header();
-    reveal();
-    counters();
-    calc();
-    mobileCta();
-  });
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", calc);
+  else calc();
 })();

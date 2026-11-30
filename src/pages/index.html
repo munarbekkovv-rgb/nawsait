@@ -1,28 +1,25 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-type="service" data-radius="soft" data-buttons="arrow" data-motion>
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="facebook-domain-verification" content="hc2fumu05f0wufdqxdwlqn0479aasx" />
   <title>Внедрение amoCRM и Битрикс24 в Казахстане за 7 дней — Lotsman Analytics</title>
   <meta name="description" content="Подключим и настроим amoCRM или Битрикс24 для отдела продаж за 7 рабочих дней: WhatsApp и Instagram в CRM, ИИ-ассистент, контроль продаж. Работаем по всему Казахстану.">
-  <meta name="theme-color" content="#071c33">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="ru_RU">
-  <meta property="og:site_name" content="Lotsman Analytics">
-  <meta property="og:title" content="Lotsman Analytics — CRM и ИИ-ассистент за 7 рабочих дней">
-  <meta property="og:description" content="Находим, где отдел продаж теряет заявки, и настраиваем amoCRM или Битрикс24 под ваш процесс. Проверка отдела продаж — бесплатно.">
+  <meta property="og:title" content="Lotsman Analytics: CRM и ИИ-ассистент для отдела продаж за 7 рабочих дней">
+  <meta property="og:description" content="Находим, где отдел продаж теряет заявки, и настраиваем amoCRM или Битрикс24 под ваш процесс. Проверка отдела продаж бесплатно.">
   <meta property="og:url" content="https://lotsman.kz/">
-  <meta property="og:image" content="https://lotsman.kz/assets/og.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
   <link rel="canonical" href="https://lotsman.kz/">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preload" href="/assets/fonts/montserrat-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/assets/fonts/inter-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/styles.css">
-  <script src="/assets/site.js"></script>
+{{inc:head}}
+  <link rel="stylesheet" href="/assets/ui/base.css">
+  <link rel="stylesheet" href="/assets/ui/window/fragment.css">
+  <link rel="stylesheet" href="/assets/ui/notify/fragment.css">
+  <link rel="stylesheet" href="/assets/ui/integrations/fragment.css">
+  <link rel="stylesheet" href="/assets/ui/checklist/fragment.css">
+  <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+  <link rel="modulepreload" href="/assets/moments/moments.js">
+  <link rel="modulepreload" href="/assets/moments/lib.js">
+  <link rel="modulepreload" href="/assets/moments/pinned-chapters/moment.js">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -51,478 +48,425 @@
   {{faq-schema}}
 </head>
 <body>
+<!-- type: service
+     deal: hero split, nav nav-split, close close-type, footer footer-visit, rhythm surface-pairs, buttons arrow,
+           mark: the client's own lighthouse logo; palette: the client's colours (start.mjs brand: sand, navy, amber);
+           type: Onest (the dealt pairings vollkorn, albert, zilla have no Cyrillic; Onest is drawn for it)
+     moments: pinned-chapters in #process (the seven days open step by step) -->
 {{inc:header}}
 
-<main id="main">
-  <!-- ============ Первый экран ============ -->
-  <section class="hero" id="top">
-    <svg class="ray" viewBox="0 0 240 200" aria-hidden="true"><polygon points="0,200 240,20 240,120" fill="#F2A33A" fill-opacity=".18"/><polygon points="0,200 240,52 240,92" fill="#F2A33A" fill-opacity=".22"/></svg>
-    <div class="wrap">
-      <div class="hero-copy">
-        <span class="eyebrow enter" style="--d: 0">Внедрение CRM в Казахстане</span>
-        <h1 class="enter" style="--d: 1">Подключим amoCRM или Битрикс24 <em>за 7&nbsp;рабочих&nbsp;дней</em></h1>
-        <p class="lead enter" style="--d: 2">Перестаньте терять заявки. Lotsman Analytics внедряет CRM в отделах продаж малого и среднего бизнеса по всему Казахстану: заявки из WhatsApp и Instagram попадают в CRM, ИИ-ассистент отвечает клиентам и передаёт менеджеру готовые заявки, а владелец видит, что происходит в продажах, прямо в Telegram.</p>
-        <div class="hero-actions enter" style="--d: 3">
-          <a class="btn btn-primary btn-shine" href="https://wa.me/77007759815?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%83%D1%8E%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D1%83%20%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Бесплатная проверка продаж</a>
-          <a class="btn btn-ghost" href="#calc"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="20" x="4" y="2" rx="2" /><line x1="8" x2="16" y1="6" y2="6" /><line x1="16" x2="16" y1="14" y2="18" /><path d="M16 10h.01" /><path d="M12 10h.01" /><path d="M8 10h.01" /><path d="M12 14h.01" /><path d="M8 14h.01" /><path d="M12 18h.01" /><path d="M8 18h.01" /></svg> Посчитать потери</a>
-        </div>
-        <ul class="trust enter" style="--d: 4">
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg> Без обязательств</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg> Гарантии в договоре</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg> Онлайн: Zoom и Telegram</li>
-        </ul>
-        <ul class="facts enter" style="--d: 5">
-          <li><b><span data-count="6">6</span></b>тестовых обращений</li>
-          <li><b><span data-count="48">48</span> ч</b>на проверку</li>
-          <li><b><span data-count="7">7</span> дней</b>до запуска CRM</li>
-        </ul>
-      </div>
-
-      <figure class="report enter-card" aria-label="Пример отчёта «Карта утечек»">
-        <div class="report-head">
-          <div>
-            <h2>Карта утечек</h2>
-            <p>6 обращений за 2 дня</p>
-          </div>
-          <span class="tag">Пример отчёта</span>
-        </div>
-        <div class="report-progress" aria-hidden="true"><span></span></div>
-        <ul class="report-list">
-          <li><span class="n">1</span><span class="what">WhatsApp, утро<small>ответили через 4 мин</small></span><span class="pill ok">норма</span></li>
-          <li><span class="n">2</span><span class="what">WhatsApp, обед<small>ответили через 52 мин</small></span><span class="pill warn">внимание</span></li>
-          <li><span class="n">3</span><span class="what">WhatsApp, вечер<small>ответа нет</small></span><span class="pill bad">критично</span></li>
-          <li><span class="n">4</span><span class="what">Заявка с сайта<small>перезвонили через 3 ч</small></span><span class="pill warn">внимание</span></li>
-          <li><span class="n">5</span><span class="what">Обращение на казахском<small>ответили через 9 мин</small></span><span class="pill ok">норма</span></li>
-          <li><span class="n">6</span><span class="what">Дожим через 24 ч<small>менеджер не написал</small></span><span class="pill bad">критично</span></li>
-        </ul>
-        <div class="report-sum"><b>2 из 6 обращений потеряны.</b> На разборе считаем, сколько это стоит в тенге в месяц, и даём 3 исправления.</div>
-        <figcaption class="report-note">Цифры условные: так выглядит структура отчёта.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <!-- ============ Проблемы и решения ============ -->
-  <section class="section pain" id="problem" aria-labelledby="problem-title">
-    <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow">Почему продажи недополучают</span>
-        <h2 id="problem-title">Реклама работает, а заявки теряются по дороге</h2>
-        <p>Обычно дело не в трафике. Клиенты пишут, но часть обращений остаётся без ответа или без продолжения — и владелец узнаёт об этом последним.</p>
-      </div>
-      <div class="grid grid-4" data-stagger>
-        <article class="card pain-card" data-reveal>
-          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6v6l4 2" /><path d="M20 12v5" /><path d="M20 21h.01" /><path d="M21.25 8.2A10 10 0 1 0 16 21.16" /></svg></div>
-          <h3>Долгий ответ</h3>
-          <p>Клиент пишет в WhatsApp и ждёт. Через час он уже покупает у тех, кто ответил первым.</p>
-          <p class="fix"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><span>ИИ-ассистент отвечает клиенту, пока менеджер занят</span></p>
-        </article>
-        <article class="card pain-card" data-reveal>
-          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2" /><path d="M12 18h.01" /></svg></div>
-          <h3>Заявки в личных телефонах</h3>
-          <p>Переписка живёт в телефонах менеджеров. Ушёл сотрудник — ушли и его клиенты.</p>
-          <p class="fix"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><span>Вся переписка WhatsApp и Instagram — в CRM компании</span></p>
-        </article>
-        <article class="card pain-card" data-reveal>
-          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m17 2 4 4-4 4" /><path d="M3 11v-1a4 4 0 0 1 4-4h14" /><path d="m7 22-4-4 4-4" /><path d="M21 13v1a4 4 0 0 1-4 4H3" /></svg></div>
-          <h3>Нет дожима</h3>
-          <p>После первого ответа клиента никто не ведёт: не напоминают, не перезванивают, не возвращают.</p>
-          <p class="fix"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><span>CRM ставит задачи и напоминает вернуться к клиенту</span></p>
-        </article>
-        <article class="card pain-card" data-reveal>
-          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49" /><path d="M14.084 14.158a3 3 0 0 1-4.242-4.242" /><path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143" /><path d="m2 2 20 20" /></svg></div>
-          <h3>Руководитель не видит картину</h3>
-          <p>Сколько заявок пришло, сколько потеряно и почему — непонятно, пока не просядет выручка.</p>
-          <p class="fix"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><span>«Маяк» присылает сигналы и вечерний отчёт в Telegram</span></p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ Калькулятор потерь ============ -->
-  <section class="section alt" id="calc" aria-labelledby="calc-title">
-    <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow">Калькулятор потерь</span>
-        <h2 id="calc-title">Сколько денег уходит вместе с потерянными заявками</h2>
-        <p>Подставьте свои цифры — расчёт займёт полминуты. Точную картину покажет бесплатная проверка.</p>
-      </div>
-      <div class="calc" data-reveal="zoom">
-        <div class="calc-inputs">
-          <label class="field">
-            <span class="field-top"><span>Заявок в месяц</span><output id="o-leads" for="c-leads">100</output></span>
-            <input type="range" id="c-leads" min="10" max="1000" step="10" value="100">
-          </label>
-          <label class="field">
-            <span class="field-top"><span>Сколько заявок теряется</span><output id="o-loss" for="c-loss">20%</output></span>
-            <input type="range" id="c-loss" min="5" max="60" step="1" value="20">
-            <span class="field-hint">Без ответа, с долгим ответом или без дожима</span>
-          </label>
-          <label class="field">
-            <span class="field-top"><span>Из заявки в продажу</span><output id="o-conv" for="c-conv">20%</output></span>
-            <input type="range" id="c-conv" min="5" max="60" step="1" value="20">
-          </label>
-          <label class="field">
-            <span class="field-top"><span>Средний чек</span><output id="o-check" for="c-check">100&nbsp;000&nbsp;₸</output></span>
-            <input type="range" id="c-check" min="0" max="15" step="1" value="5">
-          </label>
-        </div>
-        <div class="calc-result">
-          <svg class="ray" viewBox="0 0 240 200" aria-hidden="true"><polygon points="0,200 240,20 240,120" fill="#F2A33A" fill-opacity=".18"/><polygon points="0,200 240,52 240,92" fill="#F2A33A" fill-opacity=".22"/></svg>
-          <span class="calc-label">Вы можете терять около</span>
-          <strong class="calc-sum"><span id="c-month">400&nbsp;000</span>&nbsp;₸</strong>
-          <span class="calc-label">в месяц</span>
-          <p class="calc-meta">≈ <b><span id="c-year">4&nbsp;800&nbsp;000</span>&nbsp;₸</b> в год · <b id="c-lost">20</b> потерянных заявок в месяц</p>
-          <a class="btn btn-primary btn-shine" id="c-cta" href="https://wa.me/77007759815?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%83%D1%8E%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D1%83%20%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Проверить бесплатно</a>
-          <small class="calc-note">Оценка по вашим цифрам: заявки × доля потерь × конверсия × средний чек.</small>
+<main id="top">
+  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-5">
+        <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>Бесплатная проверка продаж за 48 часов</p>
+        <h1 id="hero-h">Внедрение amoCRM и Битрикс24</h1>
+        <p class="hero__lead">Запуск за 7 рабочих дней: заявки из WhatsApp и Instagram сразу в сделках, ИИ-ассистент отвечает клиентам.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="{{wa-check}}" target="_blank" rel="noopener">Получить бесплатную проверку<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+          <a class="btn btn--secondary" href="#calc">Посчитать потери</a>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- ============ Бесплатная проверка ============ -->
-  <section class="section" id="check" aria-labelledby="check-title">
-    <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow">Бесплатно</span>
-        <h2 id="check-title">Начните с проверки: покажем, где теряются заявки</h2>
-        <p>Мы пишем в вашу компанию как обычные покупатели и замеряем, как быстро и как качественно отвечает отдел продаж. Проверка бесплатная и ни к чему не обязывает.</p>
-      </div>
-
-      <div class="offer" data-stagger>
-        <article class="card" data-reveal>
-          <div class="offer-top">
-            <div>
-              <span class="who">Если CRM ещё нет</span>
-              <h3>«Карта утечек»</h3>
+      <div class="hero__media hero-crm span-6 start-7" data-visual role="img" aria-label="Входящие заявки из WhatsApp в CRM: ИИ-ассистент отвечает новым клиентам и передаёт сделки менеджерам">
+        <div class="stage stage--fade-br">
+          <div class="at-corner fit" style="--fit-max: 600px; --ax: 32px; --ay: 40px">
+            <div class="ui ui-panel ui-win" data-ui="window" data-open="Новая" data-work="ИИ отвечает" data-done="Передана">
+              <div class="ui-win__bar">
+                <span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="ui-win__crumb"><svg class="ui-brand" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Продажи <i>/</i> <b>Входящие</b></span>
+                <span class="ui-spacer"></span>
+                <span class="ui-win__search" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg><span class="ui-win__ph">Поиск</span><span class="ui-kbd">/</span></span>
+              </div>
+              <div class="ui-win__body">
+                <nav class="ui-win__side" aria-hidden="true">
+                  <span class="ui-win__nav is-on"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M2.5 9h3l1 1.5h3l1-1.5h3"/><path d="M2.5 9 4 3.5h8L13.5 9v3.5h-11z"/></svg>Новые<em>12</em></span>
+                  <span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="8" cy="6" r="2.5"/><path d="M3.5 13.5c.6-2.3 2.4-3.5 4.5-3.5s3.9 1.2 4.5 3.5"/></svg>Мои<em>5</em></span>
+                  <span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/><path d="M8 5v3l2 1.5"/></svg>Ждут ответа<em>2</em></span>
+                  <span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg>Закрытые</span>
+                  <span class="ui-win__label">Каналы</span>
+                  <span class="ui-win__nav"><span class="ui-win__hash">#</span>WhatsApp</span>
+                  <span class="ui-win__nav"><span class="ui-win__hash">#</span>Instagram</span>
+                </nav>
+                <div class="ui-win__main">
+                  <div class="ui-win__cols" aria-hidden="true"><span>Клиент</span><span>Обращение</span><span>Статус</span><span>Время</span></div>
+                  <ul class="ui-win__rows">
+                    <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">АБ</span><span class="ui-win__who">Айгерим Б.</span><span class="ui-win__sub">Чистка зубов</span><span class="ui-win__st" data-st>Новая</span><span class="ui-win__age">19:41</span></li>
+                    <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">ДС</span><span class="ui-win__who">Данияр С.</span><span class="ui-win__sub">Курс для сына</span><span class="ui-win__st" data-st>Новая</span><span class="ui-win__age">19:38</span></li>
+                    <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="4">МК</span><span class="ui-win__who">Мария К.</span><span class="ui-win__sub">Диван в Астану</span><span class="ui-win__st" data-st>Новая</span><span class="ui-win__age">19:33</span></li>
+                    <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="2">ЕТ</span><span class="ui-win__who">Ерлан Т.</span><span class="ui-win__sub">Счёт на 20 мест</span><span class="ui-win__st is-you" data-st>Менеджеру</span><span class="ui-win__age">19:27</span></li>
+                    <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="5">АН</span><span class="ui-win__who">Асель Н.</span><span class="ui-win__sub">Оплата Kaspi</span><span class="ui-win__st is-done" data-st>Передана</span><span class="ui-win__age">19:20</span></li>
+                    <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">РЖ</span><span class="ui-win__who">Руслан Ж.</span><span class="ui-win__sub">Тест-драйв</span><span class="ui-win__st is-done" data-st>Передана</span><span class="ui-win__age">19:11</span></li>
+                    <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">ГМ</span><span class="ui-win__who">Гульнар М.</span><span class="ui-win__sub">Аренда офиса</span><span class="ui-win__st is-done" data-st>Передана</span><span class="ui-win__age">18:56</span></li>
+                    <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="4">ТО</span><span class="ui-win__who">Тимур О.</span><span class="ui-win__sub">Цена ремонта</span><span class="ui-win__st is-done" data-st>Передана</span><span class="ui-win__age">18:40</span></li>
+                  </ul>
+                </div>
+              </div>
             </div>
-            <div class="price-tag">Бесплатно<small>48 часов</small></div>
           </div>
-          <ul class="checks">
-            <li>6 обращений за 2 дня с наших тестовых номеров</li>
-            <li>WhatsApp утром, в обед и вечером</li>
-            <li>Заявка через форму на вашем сайте</li>
-            <li>Обращение на казахском языке</li>
-            <li>Проверка дожима: вернётся ли менеджер к клиенту сам</li>
+        </div>
+        <div class="ly-float">
+          <div class="ly-float__row"><span class="ly-live">Маяк в Telegram</span><span>19:42</span></div>
+          <div class="ly-float__title">Клиент ждёт ответа 25 минут</div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="leaks" aria-labelledby="leaks-h">
+    <div class="wrap">
+      <div class="grid grid--top fill">
+        <div class="span-5">
+          <div class="section-head">
+            <h2 id="leaks-h">Где отдел продаж теряет заявки</h2>
+            <p>Обычно дело не в рекламе: клиенты пишут, но часть обращений остаётся без ответа или без продолжения.</p>
+          </div>
+          <ul class="rows">
+            <li><span class="rows__name">Долгий ответ</span><span class="rows__value">ИИ-ассистент</span><p>Клиент ждёт в WhatsApp час и покупает у тех, кто ответил первым.</p></li>
+            <li><span class="rows__name">Переписка в личных телефонах</span><span class="rows__value">WhatsApp в CRM</span><p>Ушёл менеджер, и вместе с ним ушли его клиенты.</p></li>
+            <li><span class="rows__name">Нет дожима</span><span class="rows__value">Задачи в CRM</span><p>После первого ответа к клиенту никто не возвращается.</p></li>
+            <li><span class="rows__name">Руководитель не видит потерь</span><span class="rows__value">Маяк</span><p>О пропущенных заявках владелец узнаёт, когда падает выручка.</p></li>
           </ul>
-        </article>
-        <article class="card" data-reveal>
-          <div class="offer-top">
-            <div>
-              <span class="who">Если CRM уже есть</span>
-              <h3>«Техосмотр CRM»</h3>
+        </div>
+        <div class="frame frame--fill pic span-6 start-7" data-visual role="img" aria-label="Переписка в WhatsApp: клиент спрашивает о курсе, 58 минут ждёт ответа и записывается в другую школу">
+          <div class="wa-chat">
+            <div class="wa-chat__head"><span class="wa-chat__av">ДС</span><span class="wa-chat__who"><b>Данияр С.</b><small>был в сети в 20:01</small></span><img src="/assets/icons/whatsapp.svg" alt="" width="24" height="24"></div>
+            <div class="wa-chat__body">
+              <p class="wa-chat__day">Сегодня</p>
+              <p class="wa-msg">Здравствуйте! Сколько стоит курс английского для сына, ему 9 лет?<time>19:02</time></p>
+              <p class="wa-msg">И есть ли места в вечерних группах?<time>19:03</time></p>
+              <p class="wa-chat__gap"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 4.5V8l2.5 1.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>58 минут без ответа</p>
+              <p class="wa-msg">Спасибо, уже записались в другую школу<time>20:01</time></p>
+              <p class="wa-msg wa-msg--me">Здравствуйте! Курс стоит…<time>20:14</time></p>
             </div>
-            <div class="price-tag">Бесплатно<small>3 дня</small></div>
           </div>
-          <ul class="checks">
-            <li>Всё, что входит в «Карту утечек»</li>
-            <li>Доступ к вашей CRM только на чтение — ничего не меняем</li>
-            <li>«Индекс здоровья CRM»: как настроена и как используется ваша CRM</li>
-            <li>Сверка: какие обращения дошли до CRM, а какие нет</li>
-          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="calc" aria-labelledby="calc-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="calc-h">Сколько стоят потерянные заявки</h2>
+        <p>Подставьте свои цифры: расчёт займёт полминуты, точную картину покажет проверка.</p>
+      </div>
+      <div class="grid grid--top fill">
+        <div class="span-6">
+          <div class="calc-inputs">
+            <div class="calc-field">
+              <div class="calc-field__top"><label for="c-leads">Заявок в месяц</label><output id="o-leads" for="c-leads">100</output></div>
+              <input type="range" id="c-leads" min="10" max="1000" step="10" value="100">
+            </div>
+            <div class="calc-field">
+              <div class="calc-field__top"><label for="c-loss">Сколько заявок теряется</label><output id="o-loss" for="c-loss">20%</output></div>
+              <input type="range" id="c-loss" min="5" max="60" step="1" value="20">
+            </div>
+            <div class="calc-field">
+              <div class="calc-field__top"><label for="c-conv">Из заявки в продажу</label><output id="o-conv" for="c-conv">20%</output></div>
+              <input type="range" id="c-conv" min="5" max="60" step="1" value="20">
+            </div>
+            <div class="calc-field">
+              <div class="calc-field__top"><label for="c-check">Средний чек</label><output id="o-check" for="c-check">100 000 ₸</output></div>
+              <input type="range" id="c-check" min="0" max="15" step="1" value="5">
+            </div>
+        </div>
+        </div>
+        <div class="frame pic calc-visual span-6 start-7" data-visual>
+          <div class="ui ui-panel calc-panel" aria-live="polite">
+            <p class="calc-panel__label">Вы можете терять около</p>
+            <p class="calc-panel__sum"><span id="c-month">400 000</span> ₸ в месяц</p>
+            <svg class="calc-panel__dots" id="c-dots" viewBox="0 0 300 60" role="img" aria-label="20 из 100 заявок теряются"></svg>
+            <p class="calc-panel__meta">Это <b><span id="c-year">4 800 000</span> ₸</b> в год и <b id="c-lost">20</b> потерянных заявок каждый месяц. Формула: заявки × доля потерь × конверсия × средний чек.</p>
+          </div>
+          <a class="btn btn--primary" id="c-cta" href="{{wa-check}}" target="_blank" rel="noopener">Получить бесплатную проверку<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="check" aria-labelledby="check-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="check-h">Бесплатная проверка за 48 часов</h2>
+        <p>Пишем вам как покупатели и замеряем скорость и качество ответов. Разбор в Zoom: потери в тенге и 3 исправления.</p>
+      </div>
+      <div class="grid">
+        <article class="card card--row card--open m-nolift span-6">
+          <h3>Карта утечек за 48 часов</h3>
+          <p>Если CRM ещё нет: 6 обращений в WhatsApp и на сайт, вопрос на казахском и проверка дожима.</p>
+          <div class="panel" role="img" aria-label="Карта утечек: шесть тестовых обращений, у каждого скорость ответа и оценка">
+            <div class="leak-card">
+            <div class="leak-card__head"><b>Карта утечек</b><span>6 обращений за 2 дня</span></div>
+            <ul class="leak-card__list">
+              <li><span class="leak-card__n">1</span><span class="leak-card__what">WhatsApp, утро<small>ответили через 4 мин</small></span><span class="leak-pill" data-tone="ok">норма</span></li>
+              <li><span class="leak-card__n">2</span><span class="leak-card__what">WhatsApp, обед<small>ответили через 52 мин</small></span><span class="leak-pill" data-tone="warn">внимание</span></li>
+              <li><span class="leak-card__n">3</span><span class="leak-card__what">WhatsApp, вечер<small>ответа нет</small></span><span class="leak-pill" data-tone="bad">потеряна</span></li>
+              <li><span class="leak-card__n">4</span><span class="leak-card__what">Форма на сайте<small>перезвонили через 3 ч</small></span><span class="leak-pill" data-tone="warn">внимание</span></li>
+              <li><span class="leak-card__n">5</span><span class="leak-card__what">Вопрос на казахском<small>ответили через 9 мин</small></span><span class="leak-pill" data-tone="ok">норма</span></li>
+              <li><span class="leak-card__n">6</span><span class="leak-card__what">Дожим через сутки<small>менеджер не написал</small></span><span class="leak-pill" data-tone="bad">потеряна</span></li>
+            </ul>
+          </div>
+          </div>
+        </article>
+        <article class="card card--row card--open m-nolift span-6">
+          <h3>Техосмотр за 3 дня</h3>
+          <p>Если CRM уже есть: всё из «Карты утечек», индекс здоровья CRM и сверка заявок, доступ только на чтение.</p>
+          <div class="panel" role="img" aria-label="Техосмотр CRM: список проверок, три из пяти пройдены">
+            <div class="ui ui-panel ui-checks" data-ui="checklist">
+              <div class="ui-checks__head">
+                <div class="ui-title">Индекс здоровья CRM</div>
+                <span class="ui-spacer"></span>
+                <div class="ui-meta" data-checks-count>3 из 5</div>
+              </div>
+              <div class="ui-checks__bar"><i data-checks-bar style="--k:0.6"></i></div>
+              <ul class="ui-checks__list">
+                <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Этапы воронки совпадают с процессом</span></li>
+                <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">У каждой сделки есть задача</span></li>
+                <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Причины отказа заполнены</span></li>
+                <li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Все заявки из WhatsApp в CRM</span></li>
+                <li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Ответ клиенту быстрее 15 минут</span></li>
+              </ul>
+            </div>
+          </div>
         </article>
       </div>
+    </div>
+  </section>
 
-      <div class="result" data-reveal>
-        <svg class="ray" viewBox="0 0 240 200" aria-hidden="true"><polygon points="0,200 240,20 240,120" fill="#F2A33A" fill-opacity=".18"/><polygon points="0,200 240,52 240,92" fill="#F2A33A" fill-opacity=".22"/></svg>
-        <div>
-          <h3>Результат — разбор в Zoom на 30 минут</h3>
-          <p>Показываем замеры по каждому обращению и отвечаем на вопросы.</p>
+  <section class="section" id="services" aria-labelledby="services-h">
+    <div class="wrap">
+      <div class="grid grid--top fill">
+        <div class="span-5">
+          <div class="section-head">
+            <h2 id="services-h">Что настраиваем в отделе продаж</h2>
+            <p>CRM под ваш процесс, каналы заявок и контроль, чтобы ни одна заявка не потерялась.</p>
+          </div>
+          <ul class="rows">
+            <li><span class="rows__name">amoCRM или Битрикс24</span><span class="rows__value">7 дней</span><p>Воронки, поля, задачи и роботы по вашему процессу и шаблону ниши.</p></li>
+            <li><span class="rows__name">WhatsApp и Instagram в CRM</span><span class="rows__value">Wazzup</span><p>Каждое обращение становится сделкой, переписка хранится в CRM.</p></li>
+            <li><span class="rows__name">ИИ-ассистент</span><span class="rows__value">24/7</span><p>Отвечает клиентам, уточняет задачу и передаёт менеджеру готовую заявку.</p></li>
+            <li><span class="rows__name">Маяк, контроль продаж</span><span class="rows__value">Telegram</span><p>Сигналы РОПу о зависших сделках и вечерний отчёт владельцу.</p></li>
+          </ul>
         </div>
-        <ol>
-          <li>Как быстро вам отвечают</li>
-          <li>Какие заявки теряются</li>
-          <li>Сколько это стоит в тенге в месяц</li>
-          <li>3 исправления, которые вы сделаете сами</li>
+        <div class="frame frame--fill pic svc-visual span-6 start-7" data-visual role="img" aria-label="Каналы в CRM: WhatsApp и Instagram подключены, Telegram подключается для уведомлений">
+          <div class="stage stage--fade-b">
+            <div class="at-corner fit" style="--fit-max: 380px; --ax: 40px; --ay: calc(50% - 130px)">
+              <div class="ui ui-panel ui-apps" data-ui="integrations">
+                <div class="ui-head">
+                  <div class="ui-title">Каналы в CRM</div>
+                  <span class="ui-spacer"></span>
+                  <div class="ui-meta" data-apps-count>2 подключено</div>
+                </div>
+                <ul class="ui-apps__list">
+                  <li class="ui-app is-on">
+                    <span class="ui-logo ui-logo--sm"><img data-icon="whatsapp" src="/assets/icons/whatsapp.svg" alt=""></span>
+                    <span class="ui-app__text"><span class="ui-app__name">WhatsApp</span><span class="ui-app__sub">Сообщения попадают в сделки</span></span>
+                    <span class="ui-app__state"><span class="ui-chip ui-app__on">Подключено</span><button class="ui-btn ui-btn--ghost ui-btn--sm ui-app__connect" type="button" tabindex="-1"><span class="ui-spin ui-app__spin" aria-hidden="true"></span><span>Подключить</span></button></span>
+                  </li>
+                  <li class="ui-app is-on">
+                    <span class="ui-logo ui-logo--sm"><img data-icon="instagram" src="/assets/icons/instagram.svg" alt=""></span>
+                    <span class="ui-app__text"><span class="ui-app__name">Instagram</span><span class="ui-app__sub">Директ и комментарии в CRM</span></span>
+                    <span class="ui-app__state"><span class="ui-chip ui-app__on">Подключено</span><button class="ui-btn ui-btn--ghost ui-btn--sm ui-app__connect" type="button" tabindex="-1"><span class="ui-spin ui-app__spin" aria-hidden="true"></span><span>Подключить</span></button></span>
+                  </li>
+                  <li class="ui-app" data-apps-target>
+                    <span class="ui-logo ui-logo--sm"><img data-icon="telegram" src="/assets/icons/telegram.svg" alt=""></span>
+                    <span class="ui-app__text"><span class="ui-app__name">Telegram</span><span class="ui-app__sub">Уведомления и отчёты</span></span>
+                    <span class="ui-app__state"><span class="ui-chip ui-app__on">Подключено</span><button class="ui-btn ui-btn--ghost ui-btn--sm ui-app__connect" type="button" tabindex="-1"><span class="ui-spin ui-app__spin" aria-hidden="true"></span><span>Подключить</span></button></span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="process" style="--h: 2" data-moment="pinned-chapters" aria-labelledby="process-h">
+    <div class="wrap mo-pc__grid">
+      <div class="mo-pc__text">
+        <h2 id="process-h">Запуск CRM за 7 рабочих дней</h2>
+        <ol class="mo-pc__steps">
+          <li class="mo-pc__step">
+            <h3>День 1: интервью и проект CRM</h3>
+            <p>Разбираем процесс продаж и собираем техническое задание, которое вы утверждаете.</p>
+            <figure class="mo-pc__visual mo-pc__visual--lit" role="img" aria-label="Проект CRM: две задачи из пяти готовы">
+              <div class="ui ui-panel ui-checks" data-ui="checklist">
+                <div class="ui-checks__head">
+                  <div class="ui-title">Проект CRM</div>
+                  <span class="ui-spacer"></span>
+                  <div class="ui-meta" data-checks-count>2 из 5</div>
+                </div>
+                <div class="ui-checks__bar"><i data-checks-bar style="--k:0.4"></i></div>
+                <ul class="ui-checks__list">
+                  <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Воронка «Продажи», 7 этапов</span></li>
+                  <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Поля сделки и клиента</span></li>
+                  <li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Роли: 4 менеджера и РОП</span></li>
+                  <li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Каналы: WhatsApp, Instagram, сайт</span></li>
+                  <li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">8 автоматизаций</span></li>
+                </ul>
+              </div>
+            </figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Дни 2–5: настройка CRM и каналов</h3>
+            <p>Воронки и роботы, WhatsApp и Instagram, ИИ-ассистент на вашей базе знаний.</p>
+            <figure class="mo-pc__visual mo-pc__visual--lit" role="img" aria-label="Воронка продаж в CRM: сделки на этапах новая заявка, квалификация и счёт выставлен">
+              <div class="board">
+                <div class="board__col"><p class="board__head">Новая заявка <span>3</span></p>
+                  <div class="board__card"><b>Айгерим Б.</b><span>WhatsApp · 1 мин</span></div>
+                  <div class="board__card"><b>Данияр С.</b><span>Instagram · 4 мин</span></div>
+                </div>
+                <div class="board__col"><p class="board__head">Квалификация <span>2</span></p>
+                  <div class="board__card is-hot"><b>Ерлан Т.</b><span>20 рабочих мест</span></div>
+                  <div class="board__card"><b>Мария К.</b><span>Диван, Астана</span></div>
+                </div>
+                <div class="board__col"><p class="board__head">Счёт выставлен <span>1</span></p>
+                  <div class="board__card"><b>Асель Н.</b><span>240 000 ₸</span></div>
+                </div>
+              </div>
+            </figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Дни 6–7: пилот, обучение и запуск</h3>
+            <p>Пилот на одном менеджере, обучение команды и акт о запуске на седьмой день.</p>
+            <figure class="mo-pc__visual mo-pc__visual--lit" role="img" aria-label="Уведомления в Telegram: ИИ-ассистент передал клиента менеджеру, Маяк прислал вечерний отчёт">
+              <div class="ui ui-notify" data-ui="notify">
+                <ul class="ui-notify__list" data-notify-list>
+                  <li class="ui-note"><span class="ui-agent ui-note__av" aria-hidden="true"></span><span class="ui-note__text"><span class="ui-note__title">ИИ-ассистент передал клиента<time>сейчас</time></span><span class="ui-note__body">Ерлан Т. просит счёт на 20 мест</span></span><span class="ui-btn ui-btn--sm ui-note__btn">Открыть</span></li>
+                  <li class="ui-note"><span class="ui-avatar ui-note__av" data-tone="5">АН</span><span class="ui-note__text"><span class="ui-note__title">Алия взяла сделку<time>4 мин</time></span><span class="ui-note__body">Асель Н., оплата через Kaspi</span></span></li>
+                  <li class="ui-note"><span class="ui-note__ico"><svg class="ui-icon" viewBox="0 0 16 16"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg></span><span class="ui-note__text"><span class="ui-note__title">Маяк: итоги дня<time>19:00</time></span><span class="ui-note__body">34 заявки, все с ответом</span></span></li>
+                </ul>
+              </div>
+            </figure>
+          </li>
         </ol>
-        <a class="btn btn-primary btn-shine" href="https://wa.me/77007759815?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%83%D1%8E%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D1%83%20%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Записаться на проверку</a>
       </div>
-
-      <p class="fit" data-reveal><b>Кому подходит проверка:</b> на заявки отвечают 2 и больше человек, приходит от 50 заявок в месяц, средний чек — от 50&nbsp;000&nbsp;₸. Если пока меньше — пришлём в подарок 10 шаблонов быстрых ответов и расскажем про «Лоцман Лайт».</p>
+      <div class="mo-pc__visuals frame"></div>
     </div>
   </section>
 
-  <!-- ============ Что внедряем ============ -->
-  <section class="section alt" id="services" aria-labelledby="services-title">
+  <section class="section" id="pricing" aria-labelledby="pricing-h">
     <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow">Что внедряем</span>
-        <h2 id="services-title">Система продаж от первой заявки до оплаты</h2>
-        <p>Настраиваем CRM под ваш процесс, подключаем каналы и ставим контроль, чтобы ни одна заявка не потерялась.</p>
+      <div class="section-head">
+        <h2 id="pricing-h">Три формата работы</h2>
+        <p>Состав, срок и гарантии фиксируем в договоре. Стоимость для вашей задачи назовём в WhatsApp.</p>
       </div>
-      <div class="grid grid-3 feature-list" data-stagger>
-        <article class="card" data-reveal>
-          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" /><path d="M8 7v7" /><path d="M12 7v4" /><path d="M16 7v9" /></svg></div>
-          <h3>CRM под ваш процесс</h3>
-          <p>amoCRM или Битрикс24: воронки, этапы, поля, задачи и роботы — по вашему процессу продаж и готовому шаблону вашей ниши.</p>
-        </article>
-        <article class="card" data-reveal>
-          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></svg></div>
-          <h3>WhatsApp и Instagram в CRM</h3>
-          <p>Каждое обращение становится сделкой, а переписка хранится в CRM, а не в телефоне менеджера. Подключаем через Wazzup.</p>
-        </article>
-        <article class="card" data-reveal>
-          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8" /><rect width="16" height="12" x="4" y="8" rx="2" /><path d="M2 14h2" /><path d="M20 14h2" /><path d="M15 13v2" /><path d="M9 13v2" /></svg></div>
-          <h3>ИИ-ассистент квалификации</h3>
-          <p>Отвечает клиентам в WhatsApp и Instagram, уточняет их задачу и передаёт менеджеру готовую заявку. Честно говорит, что он ИИ-ассистент.</p>
-        </article>
-        <article class="card" data-reveal>
-          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" /><path d="m21.854 2.147-10.94 10.939" /></svg></div>
-          <h3>Уведомления в Telegram</h3>
-          <p>Новые заявки, передачи от ИИ-ассистента и важные события в сделках приходят менеджерам и владельцу в Telegram.</p>
-        </article>
-        <article class="card" data-reveal>
-          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.07 4.93A10 10 0 0 0 6.99 3.34" /><path d="M4 6h.01" /><path d="M2.29 9.62A10 10 0 1 0 21.31 8.35" /><path d="M16.24 7.76A6 6 0 1 0 8.23 16.67" /><path d="M12 18h.01" /><path d="M17.99 11.66A6 6 0 0 1 15.77 16.67" /><circle cx="12" cy="12" r="2" /><path d="m13.41 10.59 5.66-5.66" /></svg></div>
-          <h3>«Маяк» — контроль продаж</h3>
-          <p>Замечает проблемы в сделках: клиент ждёт ответа, пропущен звонок, задача просрочена. Сигналы — РОПу, вечерний отчёт — владельцу. CRM только читает.</p>
-        </article>
-        <article class="card" data-reveal>
-          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /><path d="M22 10v6" /><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></svg></div>
-          <h3>Обучение команды</h3>
-          <p>Учим менеджеров работать в новой системе и проверяем тестовой заявкой, что каждый справляется.</p>
-        </article>
-      </div>
-      <p class="link-row" data-reveal>Подробнее: <a href="/amocrm/">внедрение amoCRM</a> · <a href="/bitrix24/">внедрение Битрикс24</a> · <a href="/whatsapp-crm/">WhatsApp в CRM</a> · <a href="/crm/">как подключить CRM</a> · <a href="/amocrm-ili-bitrix24/">amoCRM или Битрикс24</a> · <a href="/almaty/">CRM в Алматы</a> · <a href="/astana/">CRM в Астане</a></p>
-
-      <div class="niches-block" data-reveal>
-        <h3>Готовые шаблоны воронок для ниш</h3>
-        <div class="marquee">
-          <ul class="marquee-track">
-            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 2v2" /><path d="M5 2v2" /><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1" /><path d="M8 15a6 6 0 0 0 12 0v-3" /><circle cx="20" cy="10" r="2" /></svg> Клиники и стоматологии</li>
-            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v16" /><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" /></svg> Учебные центры</li>
-            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 12h4" /><path d="M10 8h4" /><path d="M14 21v-3a2 2 0 0 0-4 0v3" /><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2" /><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" /></svg> Недвижимость</li>
-            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3" /><path d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z" /><path d="M4 18v2" /><path d="M20 18v2" /><path d="M12 4v9" /></svg> Мебель</li>
-            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2" /><circle cx="7" cy="17" r="2" /><path d="M9 17h6" /><circle cx="17" cy="17" r="2" /></svg> Авто</li>
-            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /><rect width="20" height="14" x="2" y="6" rx="2" /></svg> B2B-услуги</li>
-            <li aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 2v2" /><path d="M5 2v2" /><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1" /><path d="M8 15a6 6 0 0 0 12 0v-3" /><circle cx="20" cy="10" r="2" /></svg> Клиники и стоматологии</li>
-            <li aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v16" /><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" /></svg> Учебные центры</li>
-            <li aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 12h4" /><path d="M10 8h4" /><path d="M14 21v-3a2 2 0 0 0-4 0v3" /><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2" /><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" /></svg> Недвижимость</li>
-            <li aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3" /><path d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z" /><path d="M4 18v2" /><path d="M20 18v2" /><path d="M12 4v9" /></svg> Мебель</li>
-            <li aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2" /><circle cx="7" cy="17" r="2" /><path d="M9 17h6" /><circle cx="17" cy="17" r="2" /></svg> Авто</li>
-            <li aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /><rect width="20" height="14" x="2" y="6" rx="2" /></svg> B2B-услуги</li>
-          </ul>
-        </div>
-        <p class="muted-note">Работаем и с другими нишами — настроим воронку под ваш процесс.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ Процесс ============ -->
-  <section class="section" id="process" aria-labelledby="process-title">
-    <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow">Как работаем</span>
-        <h2 id="process-title">Внедрение «Лоцман 7» по шагам</h2>
-        <p>От первого сообщения до работающей системы — по понятному плану. Ход работ видно в общей группе проекта в Telegram.</p>
-      </div>
-      <ol class="steps">
-        <li class="step" data-reveal><div><span class="when">Бесплатно</span><h3>Проверка и разбор в Zoom</h3><p>Замеряем, где теряются заявки, и показываем цифры.</p></div></li>
-        <li class="step" data-reveal><div><span class="when">До старта</span><h3>Договор и предоплата</h3><p>Фиксируем состав работ, сроки и гарантии. Оплата по счёту, безналичным переводом.</p></div></li>
-        <li class="step" data-reveal><div><span class="when">День 1</span><h3>Интервью и бриф</h3><p>Разбираем ваш процесс продаж и собираем «Проект CRM» — техническое задание, которое вы утверждаете.</p></div></li>
-        <li class="step" data-reveal><div><span class="when">Дни 2–5</span><h3>Настройка</h3><p>Настраиваем CRM, подключаем WhatsApp и Instagram, обучаем ИИ-ассистента на вашей базе знаний.</p></div></li>
-        <li class="step" data-reveal><div><span class="when">День 6</span><h3>Пилот и обучение</h3><p>ИИ-ассистент работает в режиме подсказок у одного менеджера, команда учится работать в CRM.</p></div></li>
-        <li class="step" data-reveal><div><span class="when">День 7</span><h3>Запуск</h3><p>Вся команда работает в CRM. Подписываем акт о запуске.</p></div></li>
-        <li class="step" data-reveal><div><span class="when">30 дней</span><h3>Поддержка</h3><p>Отвечаем на вопросы, дорабатываем настройки, разбираем диалоги ИИ-ассистента.</p></div></li>
-        <li class="step" data-reveal><div><span class="when">30-й день</span><h3>Проверка «до / после»</h3><p>Повторяем «Карту утечек» и сравниваем с первой проверкой.</p></div></li>
-      </ol>
-      <p class="muted-note" data-reveal>7 рабочих дней отсчитываем с момента, когда от вас получены все материалы для настройки.</p>
-    </div>
-  </section>
-
-  <!-- ============ Пакеты ============ -->
-  <section class="section alt" id="packages" aria-labelledby="packages-title">
-    <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow">Пакеты</span>
-        <h2 id="packages-title">Выберите формат внедрения</h2>
-        <p>Срок, состав и гарантии фиксируем в договоре до начала работ. Стоимость для вашей задачи назовём в WhatsApp.</p>
-      </div>
-
-      <div class="plans" data-stagger>
-        <article class="card plan" data-reveal>
-          <div>
-            <h3>Лоцман Лайт</h3>
-            <p class="sub">Быстрый старт в amoCRM</p>
-          </div>
-          <div class="term"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="10" x2="14" y1="2" y2="2" /><line x1="12" x2="15" y1="14" y2="11" /><circle cx="12" cy="14" r="8" /></svg><span>3 рабочих дня</span></div>
-          <ul class="checks">
-            <li>Одна воронка amoCRM по шаблону вашей ниши</li>
+      <div class="grid">
+        <article class="card m-nolift plan span-4">
+          <p class="t-label muted">Быстрый старт в amoCRM</p>
+          <h3>Лоцман Лайт</h3>
+          <p class="plan__term">3 рабочих дня</p>
+          <div class="plan__icons"><img src="/assets/icons/whatsapp.svg" alt="WhatsApp" width="24" height="24"><img src="/assets/icons/instagram.svg" alt="Instagram" width="24" height="24"></div>
+          <ul class="ticks">
+            <li>Одна воронка по шаблону ниши</li>
             <li>WhatsApp и Instagram в CRM</li>
-            <li>Роботы: задачи и напоминания менеджерам</li>
-            <li>Перенос базы клиентов</li>
-            <li>Обучение команды — 60 минут</li>
+            <li>Перенос базы до 1 000 контактов</li>
             <li>Поддержка 14 дней</li>
           </ul>
-          <p class="limits">До 3 пользователей, перенос базы до 1&nbsp;000 контактов. Лицензия amoCRM — от 6 месяцев. Без ИИ-ассистента и сопровождения.</p>
-          <a class="btn btn-line" href="https://wa.me/77007759815?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%C2%AB%D0%9B%D0%BE%D1%86%D0%BC%D0%B0%D0%BD%20%D0%9B%D0%B0%D0%B9%D1%82%C2%BB" target="_blank" rel="noopener">Узнать стоимость</a>
         </article>
-
-        <article class="card plan featured" data-reveal>
-          <svg class="ray" viewBox="0 0 240 200" aria-hidden="true"><polygon points="0,200 240,20 240,120" fill="#F2A33A" fill-opacity=".18"/><polygon points="0,200 240,52 240,92" fill="#F2A33A" fill-opacity=".22"/></svg>
-          <span class="badge">Рекомендуем</span>
-          <div>
-            <h3>Лоцман 7</h3>
-            <p class="sub">Полная система продаж с ИИ-ассистентом</p>
-          </div>
-          <div class="term"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="10" x2="14" y1="2" y2="2" /><line x1="12" x2="15" y1="14" y2="11" /><circle cx="12" cy="14" r="8" /></svg><span>7 рабочих дней</span></div>
-          <ul class="checks">
+        <article class="card m-nolift plan plan--main span-4">
+          <p class="t-label">Полная система продаж · рекомендуем</p>
+          <h3>Лоцман 7</h3>
+          <p class="plan__term">7 рабочих дней</p>
+          <div class="plan__icons"><img src="/assets/icons/whatsapp.svg" alt="WhatsApp" width="24" height="24"><img src="/assets/icons/instagram.svg" alt="Instagram" width="24" height="24"><img src="/assets/icons/telegram.svg" alt="Telegram" width="24" height="24"></div>
+          <ul class="ticks">
             <li>CRM под ваш процесс продаж</li>
-            <li>ИИ-ассистент квалификации заявок в WhatsApp и Instagram</li>
-            <li>Уведомления в Telegram</li>
-            <li>«Маяк» — контроль отдела продаж</li>
-            <li>Обучение команды</li>
-            <li>Первый месяц сопровождения включён</li>
-            <li>Три гарантии в договоре</li>
+            <li>ИИ-ассистент в WhatsApp и Instagram</li>
+            <li>Маяк и уведомления в Telegram</li>
+            <li>Обучение команды, месяц сопровождения и три гарантии</li>
           </ul>
-          <p class="limits">До 10 пользователей, 2 воронки, 4 канала заявок, 8 автоматизаций. ИИ: 1 сценарий, база знаний до 40 вопросов-ответов, до 500 диалогов в месяц. Перенос базы до 5&nbsp;000 контактов, 1 интеграция с сайтом.</p>
-          <a class="btn btn-primary btn-shine" href="https://wa.me/77007759815?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%C2%AB%D0%9B%D0%BE%D1%86%D0%BC%D0%B0%D0%BD%207%C2%BB" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Узнать стоимость</a>
         </article>
-
-        <article class="card plan" data-reveal>
-          <div>
-            <h3>Сопровождение</h3>
-            <p class="sub">После запуска «Лоцман 7»</p>
-          </div>
-          <div class="term"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m17 2 4 4-4 4" /><path d="M3 11v-1a4 4 0 0 1 4-4h14" /><path d="m7 22-4-4 4-4" /><path d="M21 13v1a4 4 0 0 1-4 4H3" /></svg><span>Ежемесячно</span></div>
-          <ul class="checks">
-            <li>Работа ИИ-ассистента и обновление базы знаний</li>
+        <article class="card m-nolift plan span-4">
+          <p class="t-label muted">После запуска «Лоцман 7»</p>
+          <h3>Сопровождение</h3>
+          <p class="plan__term">Каждый месяц</p>
+          <div class="plan__icons"><img src="/assets/icons/whatsapp.svg" alt="WhatsApp" width="24" height="24"><img src="/assets/icons/telegram.svg" alt="Telegram" width="24" height="24"></div>
+          <ul class="ticks">
+            <li>Работа ИИ-ассистента и база знаний</li>
             <li>Разбор 20 диалогов в месяц</li>
-            <li>«Маяк» — контроль отдела продаж</li>
-            <li>Ответ в WhatsApp за 15 минут с 9:00 до 21:00</li>
-            <li>До 5 часов доработок в месяц</li>
-            <li>Повторная «Карта утечек» на 30-й день, дальше раз в квартал</li>
+            <li>Ответ за 15 минут с 9:00 до 21:00</li>
+            <li>Повторная «Карта утечек» раз в квартал</li>
           </ul>
-          <p class="limits">Первый месяц входит в «Лоцман 7».</p>
-          <a class="btn btn-line" href="https://wa.me/77007759815?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%95%D1%81%D1%82%D1%8C%20%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%20%D0%BF%D1%80%D0%BE%20%D1%81%D0%BE%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5" target="_blank" rel="noopener">Задать вопрос</a>
         </article>
       </div>
-
-      <div class="plans-note" data-reveal>
-        <p>Лицензии CRM, Wazzup и Sipuni оплачиваются отдельно по тарифам поставщиков.</p>
-        <p>Работы сверх пакета — только с вашего согласия.</p>
+      <div class="plans-foot">
+        <p>Лицензии CRM, Wazzup и Sipuni оплачиваются отдельно по тарифам поставщиков. Работы сверх пакета только с вашего согласия.</p>
+        <a class="link" href="{{walink:Здравствуйте! Хочу узнать стоимость внедрения CRM}}" target="_blank" rel="noopener">Узнать стоимость в WhatsApp</a>
       </div>
     </div>
   </section>
 
-  <!-- ============ Гарантии ============ -->
-  <section class="section" id="guarantees" aria-labelledby="guarantees-title">
+  <section class="section" id="guarantees" aria-labelledby="guarantees-h">
     <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow">Гарантии</span>
-        <h2 id="guarantees-title">Гарантии «Лоцман 7» записаны в договоре</h2>
+      <div class="section-head">
+        <h2 id="guarantees-h">Три гарантии в договоре</h2>
         <p>Риск сроков и качества настройки мы берём на себя.</p>
       </div>
-      <div class="grid grid-3" data-stagger>
-        <article class="card guarantee" data-reveal>
-          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg></div>
-          <div>
-            <span class="who">Гарантия 1</span>
-            <h3>Заявка не попала в CRM</h3>
-            <p>Находим и устраняем причину бесплатно.</p>
-          </div>
+      <div class="grid">
+        <article class="card card--row card--open m-nolift span-4">
+          <h3>Гарантия доставки заявок</h3>
+          <p>Заявка не попала в CRM: находим и устраняем причину бесплатно.</p>
+          <div class="panel" role="img" aria-label="Пункт 1 договора: Если заявка из подключённого канала не попала в CRM, Исполнитель находит и устраняет причину бесплатно."><div class="contract contract--clause"><p class="contract__top"><span>Договор на внедрение CRM</span><span>п. 1</span></p><p>Если заявка из подключённого канала не попала в CRM, Исполнитель находит и устраняет причину бесплатно.</p></div></div>
         </article>
-        <article class="card guarantee" data-reveal>
-          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="10" x2="14" y1="2" y2="2" /><line x1="12" x2="15" y1="14" y2="11" /><circle cx="12" cy="14" r="8" /></svg></div>
-          <div>
-            <span class="who">Гарантия 2</span>
-            <h3>Не запустили за 7 рабочих дней</h3>
-            <p>Если по нашей вине — второй месяц сопровождения бесплатно.</p>
-          </div>
+        <article class="card card--row card--open m-nolift span-4">
+          <h3>Гарантия срока запуска</h3>
+          <p>Опоздали с запуском по нашей вине: второй месяц сопровождения бесплатно.</p>
+          <div class="panel" role="img" aria-label="Пункт 2 договора: Если CRM не запущена за 7 рабочих дней по вине Исполнителя, второй месяц сопровождения предоставляется бесплатно."><div class="contract contract--clause"><p class="contract__top"><span>Договор на внедрение CRM</span><span>п. 2</span></p><p>Если CRM не запущена за 7 рабочих дней по вине Исполнителя, второй месяц сопровождения предоставляется бесплатно.</p></div></div>
         </article>
-        <article class="card guarantee" data-reveal>
-          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8" /><rect width="16" height="12" x="4" y="8" rx="2" /><path d="M2 14h2" /><path d="M20 14h2" /><path d="M15 13v2" /><path d="M9 13v2" /></svg></div>
-          <div>
-            <span class="who">Гарантия 3</span>
-            <h3>ИИ ошибается чаще 1 раза из 5</h3>
-            <p>Если за первые 14 дней ИИ ошибается в квалификации чаще 1 раза из 5 диалогов — бесплатно дорабатываем сценарий и даём второй месяц сопровождения бесплатно.</p>
-          </div>
+        <article class="card card--row card--open m-nolift span-4">
+          <h3>Гарантия качества ИИ</h3>
+          <p>ИИ ошибается чаще 1 раза из 5: бесплатно дорабатываем сценарий.</p>
+          <div class="panel" role="img" aria-label="Пункт 3 договора: Если в первые 14 дней ИИ-ассистент ошибается чаще 1 раза из 5 диалогов, Исполнитель бесплатно дорабатывает сценарий."><div class="contract contract--clause"><p class="contract__top"><span>Договор на внедрение CRM</span><span>п. 3</span></p><p>Если в первые 14 дней ИИ-ассистент ошибается чаще 1 раза из 5 диалогов, Исполнитель бесплатно дорабатывает сценарий.</p></div></div>
         </article>
       </div>
-      <p class="muted-note" data-reveal>Гарантии 2 и 3 не суммируются.</p>
     </div>
   </section>
 
-  <!-- ============ Принципы ============ -->
-  <section class="section alt principles" id="principles" aria-labelledby="principles-title">
+  <section class="section" id="faq" aria-labelledby="faq-h">
     <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow">Безопасность</span>
-        <h2 id="principles-title">Бережно обращаемся с вашей CRM и данными клиентов</h2>
+      <div class="section-head faq-head">
+        <h2 id="faq-h">Частые вопросы</h2>
+        <p class="faq-ask"><img src="/assets/icons/whatsapp.svg" alt="" width="32" height="32"><a class="link" href="{{walink:Здравствуйте! У меня вопрос по внедрению CRM}}" target="_blank" rel="noopener">Задать вопрос в WhatsApp</a></p>
       </div>
-      <div class="grid grid-4" data-stagger>
-        <article class="card" data-reveal>
-          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></svg></div>
-          <h3>Ничего не удаляем</h3>
-          <p>Наши сервисы не удаляют данные в вашей CRM: удаление запрещено на уровне кода.</p>
-        </article>
-        <article class="card" data-reveal>
-          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 5h8" /><path d="M13 12h8" /><path d="M13 19h8" /><path d="m3 17 2 2 4-4" /><path d="m3 7 2 2 4-4" /></svg></div>
-          <h3>Изменения — по плану</h3>
-          <p>Перед настройкой показываем план изменений и сверяем его с утверждённым «Проектом CRM».</p>
-        </article>
-        <article class="card" data-reveal>
-          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /><path d="M20 2v4" /><path d="M22 4h-4" /><circle cx="4" cy="20" r="2" /></svg></div>
-          <h3>Честный ИИ</h3>
-          <p>ИИ-ассистент не скрывает, что он ИИ, не выдумывает цифры и не называет цены, которых нет в вашем прайсе.</p>
-        </article>
-        <article class="card" data-reveal>
-          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 8.5V5a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v16.286a.71.71 0 0 0 1.212.502l2.202-2.202A2 2 0 0 1 6.828 19H10" /><path d="M20 15v-2a2 2 0 0 0-4 0v2" /><rect x="14" y="15" width="8" height="5" rx="1" /></svg></div>
-          <h3>Переписка не хранится вечно</h3>
-          <p>Тексты диалогов ИИ-ассистента удаляются через 30 дней после закрытия. «Маяк» тексты переписки не хранит вовсе.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ Вопросы ============ -->
-  <section class="section" id="faq" aria-labelledby="faq-title">
-    <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow">Вопросы и ответы</span>
-        <h2 id="faq-title">Частые вопросы</h2>
-      </div>
-      <div class="faq" data-stagger>
-        <details data-reveal>
-          <summary>Сколько стоит проверка и что от нас нужно?</summary>
-          <p>Проверка бесплатная. Нужны номер WhatsApp и сайт, на которые мы напишем как покупатели. Для «Техосмотра CRM» — ещё доступ к вашей CRM на чтение.</p>
-        </details>
-        <details data-reveal>
-          <summary>Сколько стоит внедрение?</summary>
-          <p>Зависит от пакета и вашей задачи. Стоимость, состав и срок фиксируем в договоре до начала работ. Напишите нам в WhatsApp — менеджер назовёт стоимость для вашего случая.</p>
-        </details>
-        <details data-reveal>
-          <summary>Вы работаете с amoCRM или с Битрикс24?</summary>
-          <p>С обеими. Пакет «Лоцман Лайт» — только на amoCRM. Если CRM ещё не выбрана, обсудим выбор на разборе после проверки или прочитайте наше сравнение <a href="/amocrm-ili-bitrix24/">amoCRM и Битрикс24</a>.</p>
-        </details>
-        <details data-reveal>
-          <summary>Входят ли лицензии CRM в стоимость?</summary>
-          <p>Нет. Лицензии CRM, Wazzup и Sipuni оплачиваются отдельно по тарифам поставщиков, 100% до заказа. Подскажем, какой тариф нужен именно вам.</p>
-        </details>
-        <details data-reveal>
-          <summary>Что если вы не успеете за 7 рабочих дней?</summary>
-          <p>Если CRM не запущена за 7 рабочих дней по нашей вине, второй месяц сопровождения — бесплатно. Отсчёт начинается, когда от вас получены все материалы для настройки.</p>
-        </details>
-        <details data-reveal>
-          <summary>Как работает ИИ-ассистент и не отпугнёт ли он клиентов?</summary>
-          <p>Ассистент отвечает в WhatsApp и Instagram, уточняет задачу клиента и передаёт диалог менеджеру. Если клиент просит живого человека — сразу подключается менеджер. Сначала ассистент работает в режиме подсказок: пишет черновики, а менеджер отправляет их сам. Отвечать самостоятельно он начинает, когда не меньше 80% черновиков уходят без правок.</p>
-        </details>
-        <details data-reveal>
-          <summary>Как проходит оплата?</summary>
-          <p>По договору и счёту, безналичным переводом на счёт ИП Lotsman Analytics в АО "Kaspi Bank". «Лоцман 7» — 50% до начала работ и 50% в течение 3 рабочих дней после запуска. «Лоцман Лайт» — 100% предоплата.</p>
-        </details>
-        <details data-reveal>
-          <summary>Вы работаете только в Алматы?</summary>
-          <p>Работаем онлайн: встречи проходят в Zoom, рабочая группа проекта — в Telegram. Поэтому город, в котором находится ваша компания, не важен.</p>
-        </details>
+      <div class="faq faq--cols">
+        <div class="faq__item">
+          <h3>Сколько стоит проверка и что от нас нужно?</h3>
+          <p>Проверка бесплатная. Нужны номер WhatsApp и сайт, куда мы напишем как покупатели, а для «Техосмотра CRM» ещё доступ на чтение.</p>
+        </div>
+        <div class="faq__item">
+          <h3>Сколько стоит внедрение?</h3>
+          <p>Зависит от пакета и задачи. Стоимость, состав и срок фиксируем в договоре, цену для вашего случая назовём в WhatsApp.</p>
+        </div>
+        <div class="faq__item">
+          <h3>Вы работаете с amoCRM или с Битрикс24?</h3>
+          <p>С обеими, «Лоцман Лайт» только на amoCRM. Не выбрали CRM? Прочитайте <a href="/amocrm-ili-bitrix24/">сравнение amoCRM и Битрикс24</a>.</p>
+        </div>
+        <div class="faq__item">
+          <h3>Кто оплачивает лицензии amoCRM и Битрикс24?</h3>
+          <p>Вы, отдельно от внедрения: лицензии CRM, Wazzup и Sipuni оплачиваются по тарифам поставщиков. Подскажем нужный тариф.</p>
+        </div>
+        <div class="faq__item">
+          <h3>Не отпугнёт ли ИИ-ассистент клиентов?</h3>
+          <p>Нет. Сначала он пишет черновики, а менеджер отправляет их сам. Если клиент просит человека, сразу подключается менеджер.</p>
+        </div>
+        <div class="faq__item">
+          <h3>Не удалите ли вы наши сделки и контакты?</h3>
+          <p>Нет: удаление запрещено в коде наших сервисов. Перед настройкой показываем план изменений и сверяем его с проектом CRM.</p>
+        </div>
+        <div class="faq__item">
+          <h3>Как проходит оплата внедрения?</h3>
+          <p>По договору и счёту на ИП Lotsman Analytics. «Лоцман 7»: 50% до начала и 50% после запуска, «Лоцман Лайт»: 100% предоплата.</p>
+        </div>
+        <div class="faq__item">
+          <h3>Вы работаете только в Алматы?</h3>
+          <p>Нет, по всему Казахстану: встречи в Zoom, группа проекта в Telegram. Подробнее для <a href="/astana/">Астаны</a> и <a href="/almaty/">Алматы</a>.</p>
+        </div>
       </div>
     </div>
   </section>
-
-  <!-- ============ Контакты ============ -->
-{{inc:cta}}
 </main>
 
 {{inc:footer}}
-
-{{inc:mcta}}
 </body>
 </html>

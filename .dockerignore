@@ -1,4 +1,7 @@
 .git
+.claude
+.taste-skill
+skills-lock.json
 README.md
 src
 tools

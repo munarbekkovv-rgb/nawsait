@@ -1,0 +1,8 @@
+# Скилл дизайна ставится командой «npx skills add Leonxlnx/taste-skill» (версия в skills-lock.json),
+# в репозиторий его не кладём: это 40 МБ чужих файлов.
+/.claude/skills/design-taste-frontend/
+# Рабочие файлы проверок скилла: скриншоты, профили Chrome, отчёты. Храним только исключения.
+/.taste-skill/*
+!/.taste-skill/waivers.json
+!/.taste-skill/history.json
+!/.taste-skill/layout-history.json

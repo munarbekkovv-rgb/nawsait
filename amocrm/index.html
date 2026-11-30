@@ -1,27 +1,49 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-type="service" data-radius="soft" data-buttons="arrow" data-motion data-page="text">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Внедрение и настройка amoCRM в Казахстане — Lotsman Analytics</title>
   <meta name="description" content="Настроим amoCRM под ваш отдел продаж за 7 рабочих дней: воронки, WhatsApp и Instagram в CRM, роботы и задачи, ИИ-ассистент, отчёты в Telegram. Работаем онлайн по всему Казахстану.">
   <meta property="og:title" content="Внедрение amoCRM в Казахстане за 7 рабочих дней">
   <meta property="og:description" content="Воронки под ваш процесс, WhatsApp и Instagram в amoCRM, задачи и контроль продаж. Бесплатная проверка отдела продаж.">
   <meta property="og:url" content="https://lotsman.kz/amocrm/">
   <link rel="canonical" href="https://lotsman.kz/amocrm/">
-  <meta name="theme-color" content="#071c33">
+  <meta name="theme-color" content="#f5f1e8">
+  <meta name="site-kind" content="other">
+  <meta name="page-type" content="service">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:site_name" content="Lotsman Analytics">
   <meta property="og:image" content="https://lotsman.kz/assets/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preload" href="/assets/fonts/montserrat-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/assets/fonts/inter-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/styles.css?v=a06ba6352e">
-  <script src="/assets/site.js?v=5cd6d852fa"></script>
+  <link rel="preload" href="/assets/fonts/onest-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/system.css?v=aa881128db">
+  <link rel="stylesheet" href="/assets/ui/cards.css?v=a27fc746d1">
+  <link rel="stylesheet" href="/assets/motion/motion.css?v=54fb2c6707">
+  <link rel="stylesheet" href="/assets/backgrounds/backgrounds.css?v=9944fa8036">
+  <link rel="stylesheet" href="/assets/layout/layout.css?v=15389eca31">
+  <link rel="stylesheet" href="/assets/icons/icon.css?v=6ae00841ff">
+  <style>
+:root {
+  --p-bg: #f5f1e8; --p-surface: #ffffff; --p-ink: #0b2a4a; --p-muted: #5b6b7c;
+  --p-accent: #f2a33a; --p-accent-ink: #111111; --p-action: #0b2a4a; --p-action-ink: #f5f1e8;
+  --p-inv-bg: #0b2a4a; --p-inv-surface: #1b3655; --p-inv-ink: #f5f1e8; --p-inv-muted: #96a0aa;
+  --p-inv-accent: #f2a33a; --p-inv-accent-ink: #111111; --p-inv-action: #f2a33a; --p-inv-action-ink: #111111;
+  --font-display: "Onest", system-ui, sans-serif;
+  --font-text: "Onest", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.035em;
+  --display-tracking-xl: -0.04em;
+}
+  </style>
+  <link rel="stylesheet" href="/assets/site.css?v=9dd09a7251">
+  <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+  <script src="/assets/backgrounds/backgrounds.js?v=addbc522bc"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -48,52 +70,61 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Сколько времени занимает внедрение amoCRM?","acceptedAnswer":{"@type":"Answer","text":"По пакету «Лоцман 7» — 7 рабочих дней с момента, когда от вас получены все материалы для настройки. «Лоцман Лайт» — 3 рабочих дня. Срок записываем в договор."}},{"@type":"Question","name":"Сколько стоит внедрение amoCRM?","acceptedAnswer":{"@type":"Answer","text":"Стоимость зависит от пакета и вашей задачи, её фиксируем в договоре до начала работ. Лицензия amoCRM оплачивается отдельно по тарифам amoCRM. Напишите нам в WhatsApp — менеджер назовёт стоимость."}},{"@type":"Question","name":"Можно ли подключить WhatsApp к amoCRM?","acceptedAnswer":{"@type":"Answer","text":"Да. Подключаем WhatsApp и Instagram через Wazzup: сообщения клиентов сразу попадают в amoCRM, менеджеры отвечают из карточки сделки, а переписка остаётся у компании."}},{"@type":"Question","name":"У нас уже есть amoCRM, но ею никто не пользуется. Что делать?","acceptedAnswer":{"@type":"Answer","text":"Начните с бесплатного «Техосмотра CRM»: проверим, как отвечает отдел продаж и как используется amoCRM, и покажем, что исправить. Доступ к CRM нужен только на чтение — мы ничего не меняем."}},{"@type":"Question","name":"Перенесёте ли вы нашу базу клиентов?","acceptedAnswer":{"@type":"Answer","text":"Да. В пакете «Лоцман 7» переносим до 5 000 контактов, в «Лоцман Лайт» — до 1 000. Источник — Excel или другая система."}},{"@type":"Question","name":"Вы работаете только в Алматы?","acceptedAnswer":{"@type":"Answer","text":"Нет, работаем онлайн по всему Казахстану: встречи проходят в Zoom, рабочая группа проекта — в Telegram."}}]}</script>
 </head>
 <body>
-<a class="skip" href="#main">Перейти к содержанию</a>
-<header class="header">
-  <div class="wrap">
-    <a class="brand" href="/" aria-label="Lotsman Analytics — на главную">
-      <svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><polygon points="17,8 44,1 44,17 17,11.5" fill="#F2A33A" fill-opacity=".38"/><rect x="9" y="14" width="7.5" height="25" rx="1.5" fill="currentColor"/><rect x="9" y="31.5" width="22" height="7.5" rx="1.5" fill="currentColor"/><circle cx="12.75" cy="9.75" r="4.25" fill="#F2A33A"/></svg>
-      <span>Lotsman Analytics<small>Внедрение CRM</small></span>
-    </a>
-    <nav class="nav" aria-label="Разделы сайта">
-      <a href="/#check">Проверка</a>
-      <a href="/amocrm/">amoCRM</a>
-      <a href="/bitrix24/">Битрикс24</a>
-      <a href="/whatsapp-crm/">WhatsApp в CRM</a>
-      <a href="/#packages">Пакеты</a>
-      <a href="/#faq">Вопросы</a>
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Перейти к содержанию</a>
+    <a class="nav__logo" href="/"><svg width="28" height="28" viewBox="0 0 48 48" aria-hidden="true"><polygon points="17,8 44,1 44,17 17,11.5" fill="#F2A33A" fill-opacity=".38"/><rect x="9" y="14" width="7.5" height="25" rx="1.5" fill="currentColor"/><rect x="9" y="31.5" width="22" height="7.5" rx="1.5" fill="currentColor"/><circle cx="12.75" cy="9.75" r="4.25" fill="#F2A33A"/></svg>Lotsman Analytics</a>
+    <nav class="nav__links" aria-label="Разделы сайта">
+      <div class="nav__item"><a class="nav__link" href="/#check">Проверка</a></div>
+      <div class="nav__item">
+        <a class="nav__link" href="/#services">Услуги <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-3">
+              <p class="t-label">Внедрение</p>
+              <a href="/amocrm/">amoCRM<span>Воронки, роботы, WhatsApp</span></a>
+              <a href="/bitrix24/">Битрикс24<span>CRM, задачи, открытые линии</span></a>
+              <a href="/crm/">Подключить CRM<span>С чего начать и сколько дней</span></a>
+            </div>
+            <div class="menu-col span-3">
+              <p class="t-label">Каналы и выбор</p>
+              <a href="/whatsapp-crm/">WhatsApp в CRM<span>Переписка в сделках, не в телефонах</span></a>
+              <a href="/amocrm-ili-bitrix24/">amoCRM или Битрикс24<span>Сравнение для отдела продаж</span></a>
+            </div>
+            <div class="menu-col span-3">
+              <p class="t-label">Города</p>
+              <a href="/almaty/">CRM в Алматы<span>Внедрение для бизнеса Алматы</span></a>
+              <a href="/astana/">CRM в Астане<span>Внедрение для бизнеса Астаны</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="/#process">Процесс</a></div>
+      <div class="nav__item"><a class="nav__link" href="/#faq">Вопросы</a></div>
     </nav>
-    <a class="btn btn-primary header-cta" href="https://wa.me/77007759815?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%83%D1%8E%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D1%83%20%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Написать в WhatsApp</a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Открыть меню"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16" /><path d="M4 12h16" /><path d="M4 19h16" /></svg></button>
+    <div class="nav__actions">
+      <a class="nav__link" href="tel:+77007759815">+7&nbsp;700&nbsp;775 98 15</a>
+      <a class="btn btn--primary" href="https://wa.me/77007759815?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%83%D1%8E%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D1%83%20%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6" target="_blank" rel="noopener">Получить бесплатную проверку</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Меню">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
   </div>
-  <nav class="mobile-nav" id="mobile-nav" aria-label="Разделы сайта">
-    <a href="/#check">Бесплатная проверка</a>
-    <a href="/#calc">Калькулятор потерь</a>
-    <a href="/amocrm/">Внедрение amoCRM</a>
-    <a href="/bitrix24/">Внедрение Битрикс24</a>
-    <a href="/whatsapp-crm/">WhatsApp в CRM</a>
-    <a href="/crm/">Подключить CRM</a>
-    <a href="/#packages">Пакеты</a>
-    <a href="/#faq">Вопросы</a>
-    <a href="/#contacts">Контакты</a>
-    <a class="btn btn-primary" href="https://wa.me/77007759815?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%83%D1%8E%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D1%83%20%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Написать в WhatsApp</a>
-  </nav>
 </header>
 
-<main id="main">
-  <section class="hero page-hero">
-    <svg class="ray" viewBox="0 0 240 200" aria-hidden="true"><polygon points="0,200 240,20 240,120" fill="#F2A33A" fill-opacity=".18"/><polygon points="0,200 240,52 240,92" fill="#F2A33A" fill-opacity=".22"/></svg>
+<main id="top">
+  <section class="page-hero">
     <div class="wrap">
       <div class="hero-copy">
-        <nav class="crumbs enter" style="--d: 0" aria-label="Навигация"><a href="/">Главная</a><span aria-hidden="true">/</span><span>Внедрение amoCRM</span></nav>
-        <span class="eyebrow enter" style="--d: 0">amoCRM для бизнеса в Казахстане</span>
-        <h1 class="enter" style="--d: 1">Внедрение amoCRM <em>за 7&nbsp;рабочих&nbsp;дней</em></h1>
-        <p class="lead enter" style="--d: 2">Настроим amoCRM под ваш процесс продаж: заявки из WhatsApp, Instagram и с сайта попадают в CRM, менеджеры получают задачи, а руководитель видит воронку и потери. Работаем онлайн с компаниями по всему Казахстану — из Алматы, Астаны, Шымкента и других городов.</p>
-        <div class="hero-actions enter" style="--d: 3">
-          <a class="btn btn-primary btn-shine" href="https://wa.me/77007759815?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B2%D0%BD%D0%B5%D0%B4%D1%80%D0%B8%D1%82%D1%8C%20amoCRM" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Обсудить внедрение amoCRM</a>
-          <a class="btn btn-ghost" href="/#check">Бесплатная проверка продаж</a>
+        <nav class="crumbs" aria-label="Навигация"><a href="/">Главная</a><span aria-hidden="true">/</span><span>Внедрение amoCRM</span></nav>
+        <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>amoCRM для бизнеса в Казахстане</p>
+        <h1>Внедрение amoCRM <span class="muted">за 7&nbsp;рабочих&nbsp;дней</span></h1>
+        <p class="t-lead">Настроим amoCRM под ваш процесс продаж: заявки из WhatsApp, Instagram и с сайта попадают в CRM, менеджеры получают задачи, а руководитель видит воронку и потери. Работаем онлайн с компаниями по всему Казахстану — из Алматы, Астаны, Шымкента и других городов.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="https://wa.me/77007759815?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B2%D0%BD%D0%B5%D0%B4%D1%80%D0%B8%D1%82%D1%8C%20amoCRM" target="_blank" rel="noopener">Обсудить внедрение amoCRM</a>
+          <a class="btn btn--secondary" href="/#check">Бесплатная проверка продаж</a>
         </div>
-        <ul class="trust enter" style="--d: 4">
+        <ul class="trust">
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg> Срок и гарантии в договоре</li>
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg> Ничего не удаляем в CRM</li>
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg> Обучаем команду</li>
@@ -104,38 +135,37 @@
 
   <section class="section" id="what" aria-labelledby="what-title">
     <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow">Что входит</span>
+      <div class="section-head">
         <h2 id="what-title">Что мы настраиваем в amoCRM</h2>
         <p>Не «ставим CRM», а собираем систему продаж: каждая заявка попадает в amoCRM, у неё есть ответственный и следующий шаг.</p>
       </div>
-      <div class="grid grid-3" data-stagger>
-        <article class="card" data-reveal>
+      <div class="grid grid-3">
+        <article class="card">
           <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" /><path d="M8 7v7" /><path d="M12 7v4" /><path d="M16 7v9" /></svg></div>
           <h3>Воронки под ваш процесс</h3>
           <p>Этапы сделки повторяют реальный путь клиента от заявки до оплаты. Добавляем нужные поля, причины отказа и обязательные задачи.</p>
         </article>
-        <article class="card" data-reveal>
+        <article class="card">
           <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></svg></div>
           <h3>WhatsApp и Instagram в amoCRM</h3>
           <p>Подключаем мессенджеры через Wazzup: каждое обращение сразу становится сделкой, переписка хранится в карточке клиента. <a href="/whatsapp-crm/">Подробнее</a></p>
         </article>
-        <article class="card" data-reveal>
+        <article class="card">
           <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="8" x="3" y="3" rx="2" /><path d="M7 11v4a2 2 0 0 0 2 2h4" /><rect width="8" height="8" x="13" y="13" rx="2" /></svg></div>
           <h3>Роботы и задачи</h3>
           <p>Задача «ответить за 5 минут», напоминание о дожиме через сутки, перевод сделок между этапами — рутину делает CRM, а не менеджер.</p>
         </article>
-        <article class="card" data-reveal>
+        <article class="card">
           <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2a9 9 0 0 1 9 9" /><path d="M13 6a5 5 0 0 1 5 5" /><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg></div>
           <h3>Заявки с сайта и звонки</h3>
           <p>Формы сайта и звонки попадают в amoCRM автоматически. Телефонию подключаем через Sipuni.</p>
         </article>
-        <article class="card" data-reveal>
+        <article class="card">
           <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8" /><rect width="16" height="12" x="4" y="8" rx="2" /><path d="M2 14h2" /><path d="M20 14h2" /><path d="M15 13v2" /><path d="M9 13v2" /></svg></div>
           <h3>ИИ-ассистент</h3>
           <p>Отвечает клиентам в WhatsApp и Instagram, уточняет задачу и передаёт менеджеру готовую заявку. Честно говорит, что он ИИ-ассистент.</p>
         </article>
-        <article class="card" data-reveal>
+        <article class="card">
           <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /><path d="M22 10v6" /><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></svg></div>
           <h3>Перенос базы и обучение</h3>
           <p>Переносим клиентов из Excel или другой системы, учим менеджеров работать в amoCRM и проверяем тестовой заявкой, что каждый справляется.</p>
@@ -144,14 +174,13 @@
     </div>
   </section>
 
-  <section class="section alt" id="signs" aria-labelledby="signs-title">
+  <section class="section ground-surface" id="signs" aria-labelledby="signs-title">
     <div class="wrap two-col">
-      <div data-reveal>
-        <span class="eyebrow">Когда пора</span>
+      <div>
         <h2 id="signs-title">Признаки, что вам нужна amoCRM</h2>
         <p class="muted-lead">Если узнали свою компанию хотя бы в двух пунктах — заявки уже теряются.</p>
       </div>
-      <ul class="checks checks-lg" data-reveal>
+      <ul class="checks checks-lg">
         <li>Заявки приходят в WhatsApp, Instagram и на сайт, и их трудно собрать в одном месте</li>
         <li>На заявки отвечают два и больше менеджера</li>
         <li>Вы не знаете, сколько заявок теряется и на каком этапе</li>
@@ -164,31 +193,29 @@
 
   <section class="section" id="mistakes" aria-labelledby="mistakes-title">
     <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow">Опыт внедрений</span>
+      <div class="section-head">
         <h2 id="mistakes-title">Частые ошибки при настройке amoCRM</h2>
         <p>Из-за них CRM превращается в ещё одну таблицу, которую никто не заполняет. Каждый пункт мы закрываем при внедрении.</p>
       </div>
-      <ol class="numbered" data-stagger>
-        <li data-reveal><h3>Воронка из шаблона</h3><p>Этапы не совпадают с вашим процессом, и менеджеры двигают сделки «как получится».</p></li>
-        <li data-reveal><h3>Мессенджеры не подключены</h3><p>Переписка остаётся в телефонах, а CRM заполняют вручную и с опозданием.</p></li>
-        <li data-reveal><h3>Нет обязательных задач</h3><p>Сделки неделями висят без следующего шага, и клиент уходит к конкуренту.</p></li>
-        <li data-reveal><h3>Нет причин отказа</h3><p>Непонятно, почему теряются клиенты и что исправлять в первую очередь.</p></li>
-        <li data-reveal><h3>Команду не обучили</h3><p>CRM ведут «для галочки», и через месяц все возвращаются в WhatsApp.</p></li>
+      <ol class="numbered">
+        <li><h3>Воронка из шаблона</h3><p>Этапы не совпадают с вашим процессом, и менеджеры двигают сделки «как получится».</p></li>
+        <li><h3>Мессенджеры не подключены</h3><p>Переписка остаётся в телефонах, а CRM заполняют вручную и с опозданием.</p></li>
+        <li><h3>Нет обязательных задач</h3><p>Сделки неделями висят без следующего шага, и клиент уходит к конкуренту.</p></li>
+        <li><h3>Нет причин отказа</h3><p>Непонятно, почему теряются клиенты и что исправлять в первую очередь.</p></li>
+        <li><h3>Команду не обучили</h3><p>CRM ведут «для галочки», и через месяц все возвращаются в WhatsApp.</p></li>
       </ol>
-      <p class="muted-note" data-reveal>Через 30 дней после запуска повторяем «Карту утечек» и сравниваем результат с первой проверкой.</p>
+      <p class="muted-note">Через 30 дней после запуска повторяем «Карту утечек» и сравниваем результат с первой проверкой.</p>
     </div>
   </section>
 
-  <section class="section alt" id="packages" aria-labelledby="packages-title">
+  <section class="section ground-surface" id="packages" aria-labelledby="packages-title">
     <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow">Пакеты</span>
+      <div class="section-head">
         <h2 id="packages-title">Два формата внедрения amoCRM</h2>
         <p>Срок, состав и гарантии фиксируем в договоре. Стоимость для вашей задачи назовём в WhatsApp.</p>
       </div>
-      <div class="plans plans-2" data-stagger>
-        <article class="card plan" data-reveal>
+      <div class="plans plans-2">
+        <article class="card plan">
           <div>
             <h3>Лоцман Лайт</h3>
             <p class="sub">Быстрый старт для небольшой команды</p>
@@ -201,10 +228,9 @@
             <li>Перенос базы до 1&nbsp;000 контактов</li>
             <li>Обучение команды — 60 минут, поддержка 14 дней</li>
           </ul>
-          <a class="btn btn-line" href="https://wa.me/77007759815?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%C2%AB%D0%9B%D0%BE%D1%86%D0%BC%D0%B0%D0%BD%20%D0%9B%D0%B0%D0%B9%D1%82%C2%BB" target="_blank" rel="noopener">Узнать стоимость</a>
+          <a class="btn btn--secondary" href="https://wa.me/77007759815?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%C2%AB%D0%9B%D0%BE%D1%86%D0%BC%D0%B0%D0%BD%20%D0%9B%D0%B0%D0%B9%D1%82%C2%BB" target="_blank" rel="noopener">Узнать стоимость</a>
         </article>
-        <article class="card plan featured" data-reveal>
-          <svg class="ray" viewBox="0 0 240 200" aria-hidden="true"><polygon points="0,200 240,20 240,120" fill="#F2A33A" fill-opacity=".18"/><polygon points="0,200 240,52 240,92" fill="#F2A33A" fill-opacity=".22"/></svg>
+        <article class="card plan featured">
           <span class="badge">Рекомендуем</span>
           <div>
             <h3>Лоцман 7</h3>
@@ -218,126 +244,110 @@
             <li>Перенос базы до 5&nbsp;000 контактов</li>
             <li>Первый месяц сопровождения и три гарантии в договоре</li>
           </ul>
-          <a class="btn btn-primary btn-shine" href="https://wa.me/77007759815?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%C2%AB%D0%9B%D0%BE%D1%86%D0%BC%D0%B0%D0%BD%207%C2%BB%20%D0%B4%D0%BB%D1%8F%20amoCRM" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Узнать стоимость</a>
+          <a class="btn btn--primary" href="https://wa.me/77007759815?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%C2%AB%D0%9B%D0%BE%D1%86%D0%BC%D0%B0%D0%BD%207%C2%BB%20%D0%B4%D0%BB%D1%8F%20amoCRM" target="_blank" rel="noopener">Узнать стоимость</a>
         </article>
       </div>
-      <p class="muted-note" data-reveal>Лицензия amoCRM оплачивается отдельно по тарифам amoCRM, 100% до заказа. Подскажем, какой тариф нужен под число ваших пользователей. <a href="/#packages">Все пакеты и гарантии</a></p>
+      <p class="muted-note">Лицензия amoCRM оплачивается отдельно по тарифам amoCRM, 100% до заказа. Подскажем, какой тариф нужен под число ваших пользователей. <a href="/#pricing">Все пакеты и гарантии</a></p>
     </div>
   </section>
 
   <section class="section" id="faq" aria-labelledby="faq-title">
     <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow">Вопросы и ответы</span>
+      <div class="section-head">
         <h2 id="faq-title">Вопросы о внедрении amoCRM</h2>
       </div>
-      <div class="faq" data-stagger>
-        <details data-reveal>
+      <div class="faq">
+        <details>
           <summary>Сколько времени занимает внедрение amoCRM?</summary>
           <p>По пакету «Лоцман 7» — 7 рабочих дней с момента, когда от вас получены все материалы для настройки. «Лоцман Лайт» — 3 рабочих дня. Срок записываем в договор.</p>
         </details>
-        <details data-reveal>
+        <details>
           <summary>Сколько стоит внедрение amoCRM?</summary>
           <p>Стоимость зависит от пакета и вашей задачи, её фиксируем в договоре до начала работ. Лицензия amoCRM оплачивается отдельно по тарифам amoCRM. Напишите нам в WhatsApp — менеджер назовёт стоимость.</p>
         </details>
-        <details data-reveal>
+        <details>
           <summary>Можно ли подключить WhatsApp к amoCRM?</summary>
           <p>Да. Подключаем WhatsApp и Instagram через Wazzup: сообщения клиентов сразу попадают в amoCRM, менеджеры отвечают из карточки сделки, а переписка остаётся у компании.</p>
         </details>
-        <details data-reveal>
+        <details>
           <summary>У нас уже есть amoCRM, но ею никто не пользуется. Что делать?</summary>
           <p>Начните с бесплатного «Техосмотра CRM»: проверим, как отвечает отдел продаж и как используется amoCRM, и покажем, что исправить. Доступ к CRM нужен только на чтение — мы ничего не меняем.</p>
         </details>
-        <details data-reveal>
+        <details>
           <summary>Перенесёте ли вы нашу базу клиентов?</summary>
           <p>Да. В пакете «Лоцман 7» переносим до 5&nbsp;000 контактов, в «Лоцман Лайт» — до 1&nbsp;000. Источник — Excel или другая система.</p>
         </details>
-        <details data-reveal>
+        <details>
           <summary>Вы работаете только в Алматы?</summary>
           <p>Нет, работаем онлайн по всему Казахстану: встречи проходят в Zoom, рабочая группа проекта — в Telegram.</p>
         </details>
       </div>
-      <p class="link-row" data-reveal>Ещё по теме: <a href="/bitrix24/">Внедрение Битрикс24</a> · <a href="/amocrm-ili-bitrix24/">amoCRM или Битрикс24</a> · <a href="/whatsapp-crm/">WhatsApp в CRM</a> · <a href="/crm/">Как подключить CRM</a></p>
+      <p class="link-row">Ещё по теме: <a href="/bitrix24/">Внедрение Битрикс24</a> · <a href="/amocrm-ili-bitrix24/">amoCRM или Битрикс24</a> · <a href="/whatsapp-crm/">WhatsApp в CRM</a> · <a href="/crm/">Как подключить CRM</a></p>
     </div>
   </section>
 
-  <section class="section section-cta" id="contacts" aria-labelledby="contacts-title">
-    <div class="wrap">
-      <div class="cta" data-reveal="zoom">
-        <svg class="ray" viewBox="0 0 240 200" aria-hidden="true"><polygon points="0,200 240,20 240,120" fill="#F2A33A" fill-opacity=".18"/><polygon points="0,200 240,52 240,92" fill="#F2A33A" fill-opacity=".22"/></svg>
-        <h2 id="contacts-title">Узнайте, сколько заявок теряет ваш отдел продаж</h2>
-        <p>Напишите в WhatsApp — уточним пару цифр и запишем на бесплатную проверку.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary btn-shine" href="https://wa.me/77007759815?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%83%D1%8E%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D1%83%20%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Написать в WhatsApp</a>
-          <a class="btn btn-ghost" href="tel:+77007759815"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg> Позвонить</a>
-        </div>
-        <p class="consent">Отправляя нам сообщение, вы соглашаетесь с <a href="/privacy/">политикой конфиденциальности</a>.</p>
-        <ul class="contact-list">
-          <li><a href="tel:+77007759815"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg> +7&nbsp;700&nbsp;775 98 15</a></li>
-          <li><a href="https://wa.me/77007759815?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> WhatsApp</a></li>
-          <li><a href="mailto:lotsmankz@gmail.com"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /><rect x="2" y="4" width="20" height="16" rx="2" /></svg> lotsmankz@gmail.com</a></li>
-        </ul>
-      </div>
-    </div>
-  </section>
 </main>
 
-<footer class="footer" id="requisites">
+<footer class="footer closing footer--visit g2" id="contact" aria-labelledby="close-h">
   <div class="wrap">
-    <div class="footer-grid">
-      <div>
-        <a class="brand" href="/"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><polygon points="17,8 44,1 44,17 17,11.5" fill="#F2A33A" fill-opacity=".38"/><rect x="9" y="14" width="7.5" height="25" rx="1.5" fill="currentColor"/><rect x="9" y="31.5" width="22" height="7.5" rx="1.5" fill="currentColor"/><circle cx="12.75" cy="9.75" r="4.25" fill="#F2A33A"/></svg><span>Lotsman Analytics<small>Внедрение CRM</small></span></a>
-        <p>Внедряем amoCRM и Битрикс24 в отделах продаж малого и среднего бизнеса. Заявки из WhatsApp и Instagram — в CRM, контроль продаж — в Telegram.</p>
-        <h2>Контакты</h2>
-        <ul class="footer-links">
-          <li>Телефон и WhatsApp: <a href="tel:+77007759815" class="nowrap">+77007759815</a></li>
-          <li>Электронная почта: <a href="mailto:lotsmankz@gmail.com">lotsmankz@gmail.com</a></li>
-          <li>Отвечаем с 9:00 до 21:00 по времени Алматы</li>
-        </ul>
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Узнайте за 48 часов, где теряются ваши заявки</h2>
+        <p>Проверка бесплатная и ни к чему не обязывает. Разбор результатов в Zoom занимает 30 минут.</p>
       </div>
-      <div>
-        <h2>Реквизиты</h2>
-        <dl class="req-meta">
-          <dt>Зарегистрированное название компании</dt>
-          <dd>ИП Lotsman Analytics</dd>
-          <dt>Адрес</dt>
-          <dd>район Ауэзовский, улица Жандосова, дом 98<br>Жандосов, 98<br>Алматы, Алматы 050042<br>Казахстан</dd>
-          <dt>Телефон компании</dt>
-          <dd><a href="tel:+77007759815">+77007759815</a></dd>
-          <dt>Сайт</dt>
-          <dd><a href="https://lotsman.kz/">https://lotsman.kz/</a></dd>
-          <dt>Номер налогоплательщика</dt>
-          <dd>991214300516</dd>
-        </dl>
-      </div>
-      <div>
-        <h2>Документы</h2>
-        <ul class="footer-links">
-          <li><a href="/privacy/">Политика конфиденциальности и обработки персональных данных</a></li>
-        </ul>
-        <h2 style="margin-top: 24px">Услуги</h2>
-        <ul class="footer-links">
-          <li><a href="/amocrm/">Внедрение amoCRM</a></li>
-          <li><a href="/bitrix24/">Внедрение Битрикс24</a></li>
-          <li><a href="/crm/">Подключить CRM</a></li>
-          <li><a href="/whatsapp-crm/">WhatsApp в amoCRM и Битрикс24</a></li>
-          <li><a href="/amocrm-ili-bitrix24/">amoCRM или Битрикс24</a></li>
-          <li><a href="/almaty/">CRM в Алматы</a></li>
-          <li><a href="/astana/">CRM в Астане</a></li>
-          <li><a href="/#check">Бесплатная проверка продаж</a></li>
-        </ul>
-      </div>
+      <a class="btn btn--primary btn--xl" href="https://wa.me/77007759815?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%83%D1%8E%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D1%83%20%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6" target="_blank" rel="noopener">Получить бесплатную проверку<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      <p class="t-small muted">Отправляя нам сообщение, вы соглашаетесь с <a href="/privacy/">политикой конфиденциальности</a>.</p>
+      <ol class="next-steps">
+        <li><span class="step-num">1</span><h3>Вы пишете в WhatsApp</h3><p>Уточним сферу, число заявок в месяц и есть ли у вас CRM.</p></li>
+        <li><span class="step-num">2</span><h3>Мы пишем вам как покупатели</h3><p>6 обращений за 2 дня: WhatsApp, сайт, вопрос на казахском.</p></li>
+        <li><span class="step-num">3</span><h3>Разбор в Zoom за 30 минут</h3><p>Сумма потерь в тенге и 3 исправления, которые вы сделаете сами.</p></li>
+      </ol>
     </div>
-    <div class="footer-bottom">
-      <span>© 2026 ИП Lotsman Analytics. Все права защищены.</span>
-      <a href="/privacy/">Политика конфиденциальности</a>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-6 stack-4">
+          <address class="footer__address">улица Жандосова, 98<br>Ауэзовский район, Алматы</address>
+          <p class="footer__hint">Работаем онлайн по всему Казахстану: встречи в Zoom, рабочая группа проекта в Telegram.</p>
+          <ul class="footer__contacts">
+            <li><a href="tel:+77007759815">+7&nbsp;700&nbsp;775 98 15, телефон и WhatsApp</a></li>
+            <li><a href="mailto:lotsmankz@gmail.com">lotsmankz@gmail.com</a></li>
+            <li>Отвечаем с 9:00 до 21:00 по времени Алматы</li>
+          </ul>
+        </div>
+        <div class="span-6 start-7 stack-4">
+          <h3>Реквизиты</h3>
+          <dl class="req-meta" id="requisites">
+            <div><dt>Зарегистрированное название компании</dt><dd>ИП Lotsman Analytics</dd></div>
+            <div><dt>Адрес</dt><dd>район Ауэзовский, улица Жандосова, дом 98<br>Жандосов, 98<br>Алматы, Алматы 050042<br>Казахстан</dd></div>
+            <div><dt>Телефон компании</dt><dd><a href="tel:+77007759815">+77007759815</a></dd></div>
+            <div><dt>Сайт</dt><dd><a href="https://lotsman.kz/">https://lotsman.kz/</a></dd></div>
+            <div><dt>Номер налогоплательщика</dt><dd>991214300516</dd></div>
+          </dl>
+        </div>
+      </div>
+      <nav class="footer__nav" aria-label="Услуги">
+        <a href="/amocrm/">Внедрение amoCRM</a>
+        <a href="/bitrix24/">Внедрение Битрикс24</a>
+        <a href="/crm/">Подключить CRM</a>
+        <a href="/whatsapp-crm/">WhatsApp в CRM</a>
+        <a href="/amocrm-ili-bitrix24/">amoCRM или Битрикс24</a>
+        <a href="/almaty/">CRM в Алматы</a>
+        <a href="/astana/">CRM в Астане</a>
+      </nav>
+      <div class="footer__legal">
+        <span>© 2026 ИП Lotsman Analytics</span>
+        <a href="/privacy/">Политика конфиденциальности и обработки персональных данных</a>
+      </div>
     </div>
   </div>
 </footer>
+<nav class="actionbar" aria-label="Быстрые действия">
+  <a class="btn btn--primary" href="https://wa.me/77007759815?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%83%D1%8E%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D1%83%20%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6" target="_blank" rel="noopener">Получить бесплатную проверку</a>
+</nav>
+<script type="module" src="/assets/system.js?v=8e0053b10e"></script>
+<script type="module" src="/assets/motion/motion.js?v=37f5401f9e"></script>
+<script type="module" src="/assets/layout/layout.js?v=80c8e3b587"></script>
+<script src="/assets/site.js?v=110a8a3e23" defer></script>
 
-<div class="mcta" id="mcta">
-  <a class="btn btn-primary btn-shine" href="https://wa.me/77007759815?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%83%D1%8E%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D1%83%20%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Бесплатная проверка</a>
-  <a class="mcta-call" href="tel:+77007759815" aria-label="Позвонить"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg></a>
-</div>
 </body>
 </html>

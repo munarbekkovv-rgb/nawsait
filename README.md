@@ -12,11 +12,40 @@
 | `src/icons/*.svg`            | Иконки Lucide (ISC) и значок WhatsApp (Simple Icons, CC0)             |
 | `tools/build.mjs`            | Сборка: `node tools/build.mjs` пишет готовые страницы в корень        |
 | `index.html`, `*/index.html` | Готовые страницы (не править руками — перезапишутся сборкой)          |
-| `assets/styles.css`, `site.js` | Стили и скрипт: меню, анимации, калькулятор, нижняя кнопка          |
+| `assets/system.css`, `system.js`, `ui/`, `motion/`, `layout/`, `moments/`, `backgrounds/`, `icons/icon.css` | Дизайн-система taste-skill — файлы кита, **не править** (проверки скилла это запрещают) |
+| `assets/site.css`            | Свои стили сайта поверх системы: шрифт Onest, калькулятор, «Карта утечек», реквизиты, текстовые страницы |
+| `assets/site.js`             | Калькулятор потерь (меню, нижнюю кнопку и анимации ведут скрипты системы) |
+| `.taste-skill/waivers.json`  | Обоснованные исключения проверок скилла (реквизиты Meta, длина заголовка) |
 | `Caddyfile`, `Dockerfile`    | Веб-сервер Caddy для Railway                                          |
 
 После правок в `src/` или `assets/` запустите `node tools/build.mjs` и закоммитьте и исходники, и
-готовые страницы. Сборка сама ставит версию к стилям и скрипту, чтобы браузеры не держали старые.
+готовые страницы. Сборка сама ставит версию (`?v=`) ко всем стилям и скриптам в страницах, чтобы браузеры
+не держали старые.
+
+## Дизайн: taste-skill
+
+Главная собрана по скиллу [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) (версия в
+`skills-lock.json`): тип страницы «service», первый экран `split`, шапка `nav-split`, финал `close-type`,
+подвал `footer-visit`, ритм `surface-pairs`, кнопки `arrow`, движение — `pinned-chapters` в блоке «Процесс».
+Цвета бренда (песочный, тёмно-синий, янтарный акцент) пропущены через `start.mjs brand`. Шрифт — Onest:
+предложенные скиллом пары (Vollkorn, Albert Sans, Zilla Slab) не рисуют кириллицу.
+
+Логика главной для заявок: первый экран (что делаем + проверка бесплатно) → где теряются заявки (переписка
+в WhatsApp) → калькулятор потерь в тенге → бесплатная проверка (Карта утечек, Техосмотр) → что настраиваем
+→ 7 дней по шагам → пакеты → гарантии в договоре → вопросы → финальный призыв с тремя шагами «что будет
+после сообщения». Главное действие везде одно — «Получить бесплатную проверку» (WhatsApp), на телефоне оно
+закреплено внизу экрана.
+
+Проверить главную после правок (нужен установленный скилл: `npx skills add Leonxlnx/taste-skill`):
+
+```bash
+S=.claude/skills/design-taste-frontend
+node $S/scripts/copy-lint.mjs index.html --kind service
+node $S/scripts/gate.mjs index.html          # последняя строка должна быть GATE: PASS
+```
+
+В `Caddyfile` в CSP разрешены два встроенных скрипта системы по их sha256. Если они поменяются (их текст в
+`src/partials/head.html` и `src/pages/index.html`), пересчитайте хеши, иначе браузер их заблокирует.
 
 ## Страницы для поиска Google
 
@@ -62,7 +91,7 @@ https://lotsman.kz/
 ## Локальный просмотр
 
 ```bash
-python3 -m http.server 8000   # затем открыть http://localhost:8000
+python3 -m http.server 8000   # затем открыть http://localhost:8000 (без заголовков Caddy)
 ```
 
 ## Публикация
@@ -101,4 +130,6 @@ Meta Business Manager → Настройки компании → Безопас
 
 ## Лицензии
 
-Шрифты Inter и Montserrat распространяются по SIL Open Font License 1.1, иконки — Lucide (ISC).
+Шрифт Onest распространяется по SIL Open Font License 1.1 (`assets/fonts/ONEST-LICENSE.txt`), иконки —
+Lucide (ISC), знаки WhatsApp, Instagram и Telegram — SVG Logos (CC0, `assets/icons/icons-credits.json`),
+дизайн-система — taste-skill (файлы кита в `assets/`).

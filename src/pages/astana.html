@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-type="service" data-radius="soft" data-buttons="arrow" data-motion data-page="text">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Внедрение amoCRM и Битрикс24 в Астане — Lotsman Analytics</title>
   <meta name="description" content="Внедрение и настройка amoCRM и Битрикс24 для отделов продаж в Астане онлайн за 7 рабочих дней: WhatsApp и Instagram в CRM, задачи, обучение менеджеров. Бесплатная проверка отдела продаж.">
   <meta property="og:title" content="Внедрение amoCRM и Битрикс24 в Астане">
@@ -38,20 +38,19 @@
 <body>
 {{inc:header}}
 
-<main id="main">
-  <section class="hero page-hero">
-    {{ray}}
+<main id="top">
+  <section class="page-hero">
     <div class="wrap">
       <div class="hero-copy">
-        <nav class="crumbs enter" style="--d: 0" aria-label="Навигация"><a href="/">Главная</a><span aria-hidden="true">/</span><span>CRM в Астане</span></nav>
-        <span class="eyebrow enter" style="--d: 0">{{i:map-pin:16}} Астана</span>
-        <h1 class="enter" style="--d: 1">Внедрение amoCRM и Битрикс24 <em>в Астане</em></h1>
-        <p class="lead enter" style="--d: 2">Настраиваем CRM для отделов продаж компаний Астаны полностью онлайн. Заявки из WhatsApp, Instagram и с сайта попадают в одну систему, менеджеры получают задачи, а руководитель видит, где теряются клиенты. Запуск — за 7 рабочих дней.</p>
-        <div class="hero-actions enter" style="--d: 3">
-          <a class="btn btn-primary btn-shine" href="{{walink:Здравствуйте! Мы из Астаны, хотим внедрить CRM}}" target="_blank" rel="noopener">{{wa}} Обсудить CRM для компании</a>
-          <a class="btn btn-ghost" href="#check">Бесплатная проверка продаж</a>
+        <nav class="crumbs" aria-label="Навигация"><a href="/">Главная</a><span aria-hidden="true">/</span><span>CRM в Астане</span></nav>
+        <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>{{i:map-pin:16}} Астана</p>
+        <h1>Внедрение amoCRM и Битрикс24 <span class="muted">в Астане</span></h1>
+        <p class="t-lead">Настраиваем CRM для отделов продаж компаний Астаны полностью онлайн. Заявки из WhatsApp, Instagram и с сайта попадают в одну систему, менеджеры получают задачи, а руководитель видит, где теряются клиенты. Запуск — за 7 рабочих дней.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="{{walink:Здравствуйте! Мы из Астаны, хотим внедрить CRM}}" target="_blank" rel="noopener">Обсудить CRM для компании</a>
+          <a class="btn btn--secondary" href="#check">Бесплатная проверка продаж</a>
         </div>
-        <ul class="trust enter" style="--d: 4">
+        <ul class="trust">
           <li>{{i:check:16}} Полностью онлайн</li>
           <li>{{i:check:16}} Один часовой пояс</li>
           <li>{{i:check:16}} Срок и гарантии в договоре</li>
@@ -62,28 +61,27 @@
 
   <section class="section" id="remote" aria-labelledby="remote-title">
     <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow">Онлайн-формат</span>
+      <div class="section-head">
         <h2 id="remote-title">Как мы внедряем CRM для компаний Астаны без выезда</h2>
         <p>Наша команда в Алматы, но для вас это незаметно: весь проект идёт онлайн, а результат такой же, как при работе на месте.</p>
       </div>
-      <div class="grid grid-4" data-stagger>
-        <article class="card" data-reveal>
+      <div class="grid grid-4">
+        <article class="card">
           <div class="icon">{{i:clock}}</div>
           <h3>Один часовой пояс</h3>
           <p>С 1 марта 2024 года весь Казахстан живёт по одному времени, поэтому созваниваемся в ваши рабочие часы.</p>
         </article>
-        <article class="card" data-reveal>
+        <article class="card">
           <div class="icon">{{i:video}}</div>
           <h3>Встречи в Zoom</h3>
           <p>Разбор проверки, интервью и обучение команды проходят онлайн — менеджеров не нужно отрывать от работы надолго.</p>
         </article>
-        <article class="card" data-reveal>
+        <article class="card">
           <div class="icon">{{i:send}}</div>
           <h3>Группа в Telegram</h3>
           <p>Ход работ, вопросы и согласования — в общей группе проекта. Вы всегда видите, на каком этапе внедрение.</p>
         </article>
-        <article class="card" data-reveal>
+        <article class="card">
           <div class="icon">{{i:file-text}}</div>
           <h3>Договор и счёт в PDF</h3>
           <p>Документы присылаем электронно, оплата — безналичным переводом по счёту.</p>
@@ -92,17 +90,16 @@
     </div>
   </section>
 
-  <section class="section alt" id="check" aria-labelledby="check-title">
+  <section class="section ground-surface" id="check" aria-labelledby="check-title">
     <div class="wrap two-col">
-      <div data-reveal>
-        <span class="eyebrow">Бесплатно</span>
+      <div>
         <h2 id="check-title">Начнём с проверки вашего отдела продаж</h2>
         <p class="muted-lead">Пишем в вашу компанию как обычные покупатели и замеряем, как быстро и как качественно вам отвечают. Итоги разбираем в Zoom за 30 минут — с цифрами и тремя исправлениями, которые вы сделаете сами.</p>
-        <div class="hero-actions">
-          <a class="btn btn-night" href="{{walink:Здравствуйте! Хочу бесплатную проверку отдела продаж}}" target="_blank" rel="noopener">Записаться на проверку</a>
+        <div class="btn-row">
+          <a class="btn btn--secondary" href="{{walink:Здравствуйте! Хочу бесплатную проверку отдела продаж}}" target="_blank" rel="noopener">Записаться на проверку</a>
         </div>
       </div>
-      <ul class="checks checks-lg" data-reveal>
+      <ul class="checks checks-lg">
         <li>6 обращений за 2 дня с наших тестовых номеров</li>
         <li>WhatsApp утром, в обед и вечером</li>
         <li>Заявка через форму на вашем сайте</li>
@@ -114,20 +111,19 @@
 
   <section class="section" id="services" aria-labelledby="services-title">
     <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow">Что внедряем</span>
+      <div class="section-head">
         <h2 id="services-title">amoCRM, Битрикс24 и мессенджеры</h2>
       </div>
-      <div class="grid grid-3" data-stagger>
-        <a class="card card-link" href="/amocrm/" data-reveal>
+      <div class="grid grid-3">
+        <a class="card card-link" href="/amocrm/">
           <h3>Внедрение amoCRM {{i:arrow-right:20}}</h3>
           <p>Простая CRM для продаж через мессенджеры. Пакет «Лоцман 7» — 7 рабочих дней, «Лайт» — 3 рабочих дня.</p>
         </a>
-        <a class="card card-link" href="/bitrix24/" data-reveal>
+        <a class="card card-link" href="/bitrix24/">
           <h3>Внедрение Битрикс24 {{i:arrow-right:20}}</h3>
           <p>Для компаний, которым нужна единая система для нескольких отделов.</p>
         </a>
-        <a class="card card-link" href="/whatsapp-crm/" data-reveal>
+        <a class="card card-link" href="/whatsapp-crm/">
           <h3>WhatsApp в CRM {{i:arrow-right:20}}</h3>
           <p>WhatsApp и Instagram в amoCRM или Битрикс24 через Wazzup.</p>
         </a>
@@ -135,43 +131,40 @@
     </div>
   </section>
 
-  <section class="section alt" id="faq" aria-labelledby="faq-title">
+  <section class="section ground-surface" id="faq" aria-labelledby="faq-title">
     <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow">Вопросы и ответы</span>
+      <div class="section-head">
         <h2 id="faq-title">Вопросы о внедрении CRM в Астане</h2>
       </div>
-      <div class="faq" data-stagger>
-        <details data-reveal>
+      <div class="faq">
+        <details>
           <summary>Вы работаете с компаниями из Астаны?</summary>
           <p>Да. Работаем полностью онлайн: встречи в Zoom, рабочая группа проекта в Telegram, договор и счёт в PDF. Наша команда находится в Алматы.</p>
         </details>
-        <details data-reveal>
+        <details>
           <summary>Есть ли разница во времени между Алматы и Астаной?</summary>
           <p>Нет. С 1 марта 2024 года весь Казахстан живёт по одному часовому поясу, поэтому встречи и поддержка — в ваши рабочие часы.</p>
         </details>
-        <details data-reveal>
+        <details>
           <summary>Сколько стоит внедрение amoCRM или Битрикс24?</summary>
           <p>Стоимость зависит от системы, пакета и вашей задачи, её фиксируем в договоре до начала работ. Лицензия CRM оплачивается отдельно по тарифам вендора. Напишите нам в WhatsApp — менеджер назовёт стоимость.</p>
         </details>
-        <details data-reveal>
+        <details>
           <summary>Как быстро вы запустите CRM?</summary>
           <p>По пакету «Лоцман 7» — за 7 рабочих дней, по «Лоцман Лайт» для amoCRM — за 3 рабочих дня. Отсчёт начинается, когда от вас получены все материалы для настройки.</p>
         </details>
-        <details data-reveal>
+        <details>
           <summary>Как проходит обучение менеджеров онлайн?</summary>
           <p>Обучаем команду в Zoom на понятных примерах и проверяем тестовой заявкой, что каждый менеджер справляется с работой в CRM.</p>
         </details>
       </div>
-      <p class="link-row" data-reveal>Ещё по теме: <a href="/amocrm/">Внедрение amoCRM</a> · <a href="/bitrix24/">Внедрение Битрикс24</a> · <a href="/crm/">Как подключить CRM</a> · <a href="/almaty/">CRM в Алматы</a></p>
+      <p class="link-row">Ещё по теме: <a href="/amocrm/">Внедрение amoCRM</a> · <a href="/bitrix24/">Внедрение Битрикс24</a> · <a href="/crm/">Как подключить CRM</a> · <a href="/almaty/">CRM в Алматы</a></p>
     </div>
   </section>
 
-  {{inc:cta}}
 </main>
 
 {{inc:footer}}
 
-{{inc:mcta}}
 </body>
 </html>

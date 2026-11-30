@@ -10,7 +10,10 @@
 //   {{mark}} {{mark:30}}       — знак маяка Lotsman
 //   {{ray}}                    — янтарный луч для тёмных блоков
 //   {{walink:Текст}}           — ссылка wa.me на номер компании с готовым сообщением
-//   {{faq-schema}}             — разметка FAQPage для Google из вопросов <details> на странице
+//   {{wa-check}}               — ссылка wa.me с сообщением «Хочу бесплатную проверку…» (главное действие)
+//   {{h}}                      — "" на главной и "/" на остальных: ссылки на разделы главной (#check)
+//   {{faq-schema}}             — разметка FAQPage для Google из вопросов на странице
+//                                (<div class="faq__item"><h3>..</h3><p>..</p></div> или <details>)
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
@@ -69,8 +72,11 @@ const plain = (html) =>
     .trim();
 
 const faqSchema = (html) => {
-  const items = [...html.matchAll(/<details[^>]*>\s*<summary>([\s\S]*?)<\/summary>\s*<p>([\s\S]*?)<\/p>\s*<\/details>/g)];
-  if (!items.length) throw new Error("{{faq-schema}} на странице без вопросов <details>");
+  const items = [
+    ...html.matchAll(/<details[^>]*>\s*<summary>([\s\S]*?)<\/summary>\s*<p>([\s\S]*?)<\/p>\s*<\/details>/g),
+    ...html.matchAll(/<div class="faq__item">\s*<h3>([\s\S]*?)<\/h3>\s*<p>([\s\S]*?)<\/p>\s*<\/div>/g),
+  ];
+  if (!items.length) throw new Error("{{faq-schema}} на странице без вопросов");
   const data = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -86,18 +92,18 @@ const faqSchema = (html) => {
 // Версия файла в адресе: после правок браузер точно скачает новые стили и скрипт.
 const ver = (f) => crypto.createHash("md5").update(fs.readFileSync(path.join(root, f))).digest("hex").slice(0, 10);
 const versioned = (html) =>
-  html
-    .replace(/\/assets\/styles\.css"/g, `/assets/styles.css?v=${ver("assets/styles.css")}"`)
-    .replace(/\/assets\/site\.js"/g, `/assets/site.js?v=${ver("assets/site.js")}"`);
+  html.replace(/"\/(assets\/[a-z0-9/_-]+\.(?:css|js))"/g, (_, f) => `"/${f}?v=${ver(f)}"`);
 
-const render = (tpl) => {
+const render = (tpl, page) => {
   let html = tpl.replace(/\{\{inc:([a-z-]+)\}\}/g, (_, n) => fs.readFileSync(src("partials", `${n}.html`), "utf8").trim());
   html = nbspText(html)
     .replace(/\{\{i:([a-z0-9-]+)(?::(\d+))?\}\}/g, (_, n, s) => icon(n, s ? Number(s) : 22))
     .replace(/\{\{wa(?::(\d+))?\}\}/g, (_, s) => wa(s ? Number(s) : 20))
     .replace(/\{\{mark(?::(\d+))?\}\}/g, (_, s) => mark(s ? Number(s) : 28))
     .replace(/\{\{ray\}\}/g, ray)
-    .replace(/\{\{walink:([^}]+)\}\}/g, (_, t) => waLink(t));
+    .replace(/\{\{wa-check\}\}/g, waLink("Здравствуйте! Хочу бесплатную проверку отдела продаж"))
+    .replace(/\{\{walink:([^}]+)\}\}/g, (_, t) => waLink(t))
+    .replace(/\{\{h\}\}/g, page === "index.html" ? "" : "/");
   if (html.includes("{{faq-schema}}")) html = html.replace("{{faq-schema}}", faqSchema(html));
   return versioned(html);
 };
@@ -105,7 +111,7 @@ const render = (tpl) => {
 // ONLY=index.html,404.html — собрать только эти страницы (для проверки).
 const only = process.env.ONLY ? process.env.ONLY.split(",") : null;
 for (const [from, to] of PAGES.filter(([f]) => !only || only.includes(f))) {
-  const html = render(fs.readFileSync(src("pages", from), "utf8"));
+  const html = render(fs.readFileSync(src("pages", from), "utf8"), from);
   const left = html.match(/\{\{[^}]*\}\}/);
   if (left) throw new Error(`${from}: не подставлено ${left[0]}`);
   fs.mkdirSync(path.dirname(path.join(root, to)), { recursive: true });

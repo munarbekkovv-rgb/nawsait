@@ -1,0 +1,371 @@
+/* Lotsman Analytics: шрифт и стили страниц поверх дизайн-системы (assets/system.css и кит).
+   Здесь только то, чего нет в системе: картинки внутри визуалов, калькулятор, реквизиты,
+   текстовые страницы (услуги, города, политика). Цвета и отступы берём из токенов системы. */
+
+/* ---------- Onest: свои файлы, кириллица и казахские буквы ---------- */
+@font-face { font-family: "Onest"; font-style: normal; font-display: swap; font-weight: 100 900;
+  src: url(/assets/fonts/onest-cyrillic-ext-wght-normal.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+@font-face { font-family: "Onest"; font-style: normal; font-display: swap; font-weight: 100 900;
+  src: url(/assets/fonts/onest-cyrillic-wght-normal.woff2) format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Onest"; font-style: normal; font-display: swap; font-weight: 100 900;
+  src: url(/assets/fonts/onest-latin-ext-wght-normal.woff2) format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Onest"; font-style: normal; font-display: swap; font-weight: 100 900;
+  src: url(/assets/fonts/onest-latin-wght-normal.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+/* ---------- логотип: маяк в цвете текста, луч и огонь янтарные ---------- */
+.nav__logo svg { height: 28px; width: 28px; }
+.footer .nav__logo svg { height: 1em; width: 1em; }
+
+/* ---------- первый экран: окно CRM на мягкой подложке ---------- */
+.hero-crm { background: color-mix(in oklab, var(--ink) 6%, var(--bg)); border: 1px solid var(--line); }
+
+/* ---------- картинки разделов: мягкая подложка, высота как у текста рядом ---------- */
+.pic { background: color-mix(in oklab, var(--p-ink) 6%, var(--p-bg)); padding: var(--s-7); }
+@media (min-width: 1024px) { .grid--top > .pic { align-self: stretch; } }
+.pic.frame--fill { min-height: 360px; }
+@media (max-width: 639px) { .pic { padding: var(--s-5) var(--s-4); } }
+
+/* ---------- «Карта утечек»: отчёт проверки ---------- */
+.leak-card { width: min(100%, 440px); background: #fff; border: 1px solid color-mix(in oklab, var(--ink) 12%, transparent);
+  border-radius: 12px; padding: 20px 20px 8px; font-size: 14px; color: var(--ink);
+  box-shadow: 0 1px 2px rgba(11, 42, 74, .06), 0 12px 32px rgba(11, 42, 74, .08); }
+.leak-card__head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-bottom: 12px;
+  border-bottom: 1px solid color-mix(in oklab, var(--ink) 10%, transparent); }
+.leak-card__head b { font-weight: 500; font-size: 16px; }
+.leak-card__head span { color: var(--muted); font-size: 13px; }
+.leak-card__list li { display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; align-items: center; gap: 12px; padding: 10px 0;
+  border-bottom: 1px solid color-mix(in oklab, var(--ink) 8%, transparent); }
+.leak-card__list li:last-child { border-bottom: 0; }
+.leak-card__n { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; font-weight: 500;
+  background: color-mix(in oklab, var(--ink) 7%, transparent); }
+.leak-card__what { font-weight: 500; line-height: 1.35; }
+.leak-card__what small { display: block; font-weight: 400; color: var(--muted); font-size: 13px; }
+.leak-pill { font-size: 12px; font-weight: 500; padding: 3px 8px; border-radius: 6px; white-space: nowrap;
+  background: color-mix(in oklab, var(--ink) 7%, transparent); color: var(--ink); }
+.leak-pill[data-tone="warn"] { background: color-mix(in oklab, #f2a33a 22%, transparent); }
+.leak-pill[data-tone="bad"] { background: var(--ink); color: #fff; }
+
+/* ---------- каналы в CRM ---------- */
+.svc-visual { min-height: 400px; }
+@media (max-width: 639px) { .svc-visual { min-height: 300px; } }
+
+/* ---------- калькулятор потерь ---------- */
+.calc-inputs { display: grid; gap: var(--s-6); }
+.calc-field { display: grid; gap: var(--s-3); }
+.calc-field__top { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s-4); font-weight: 500; }
+.calc-field output { font-variant-numeric: tabular-nums; font-size: var(--t-card, 20px); }
+.calc-field input[type="range"] { --p: 50%; -webkit-appearance: none; appearance: none; width: 100%; height: 44px; margin: 0; background: transparent; cursor: pointer; }
+.calc-field input[type="range"]::-webkit-slider-runnable-track { height: 6px; border-radius: 3px;
+  background: linear-gradient(to right, var(--ink) var(--p), color-mix(in oklab, var(--ink) 14%, transparent) var(--p)); }
+.calc-field input[type="range"]::-moz-range-track { height: 6px; border-radius: 3px; background: color-mix(in oklab, var(--ink) 14%, transparent); }
+.calc-field input[type="range"]::-moz-range-progress { height: 6px; border-radius: 3px; background: var(--ink); }
+.calc-field input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 24px; height: 24px; margin-top: -9px; border-radius: 50%;
+  background: var(--accent); border: 3px solid var(--bg); box-shadow: 0 0 0 1px var(--ink); }
+.calc-field input[type="range"]::-moz-range-thumb { width: 18px; height: 18px; border-radius: 50%; background: var(--accent); border: 3px solid var(--bg); box-shadow: 0 0 0 1px var(--ink); }
+.calc-field input[type="range"]:focus-visible { outline: 2px solid var(--action); outline-offset: 4px; border-radius: 6px; }
+.calc-result { display: grid; gap: var(--s-4); align-content: start; }
+.calc-result__label { color: var(--muted); }
+.calc-result__sum { font: var(--display-weight) var(--t-h2)/1.1 var(--font-display); letter-spacing: var(--display-tracking); font-variant-numeric: tabular-nums; }
+.calc-result__meta { color: var(--ink); }
+.calc-result .btn { justify-self: start; }
+
+/* ---------- списки с галочками в карточках ---------- */
+.ticks { display: grid; gap: var(--s-2); margin-top: var(--s-4); }
+.ticks li { position: relative; padding-left: 28px; color: var(--ink); }
+.ticks li::before { content: ""; position: absolute; left: 2px; top: .45em; width: 14px; height: 8px; border-left: 2px solid var(--ink);
+  border-bottom: 2px solid var(--ink); transform: rotate(-45deg); }
+.card > .t-label + h3 { margin-top: var(--s-2); }
+.check-note { margin-top: var(--s-6); max-width: 72ch; color: var(--ink); }
+
+/* ---------- пакеты ---------- */
+.plan__term { font: var(--display-weight) var(--t-h3, 28px)/1.2 var(--font-display); letter-spacing: var(--display-tracking); margin-top: var(--s-3); }
+.plan--main { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.plans-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-4) var(--s-6); margin-top: var(--s-6); }
+.plans-foot p { max-width: 64ch; color: var(--ink); }
+
+/* ---------- принципы работы с данными ---------- */
+.principles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-5); margin-top: var(--s-8); }
+.principles h3 { font-size: var(--t-body); font-weight: 500; margin-bottom: var(--s-2); }
+.principles p { color: var(--ink); }
+@media (max-width: 1023px) { .principles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 639px) { .principles { grid-template-columns: 1fr; margin-top: var(--s-7); } }
+
+/* ---------- воронка сделок (шаг «Настройка») ---------- */
+.board { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; width: min(100%, 520px); font: 13px/1.35 var(--font-text); color: var(--ink); }
+.board__col { display: grid; gap: 8px; align-content: start; padding: 10px; border-radius: 12px; background: color-mix(in oklab, #fff 55%, transparent); }
+.board__head { display: flex; justify-content: space-between; font-weight: 500; font-size: 12px; color: var(--muted); padding: 2px 2px 4px; }
+.board__card { display: grid; gap: 2px; padding: 10px; border-radius: 8px; background: #fff; border: 1px solid color-mix(in oklab, var(--ink) 10%, transparent); }
+.board__card b { font-weight: 500; }
+.board__card span { color: var(--muted); font-size: 12px; }
+.board__card.is-hot { box-shadow: inset 3px 0 0 #f2a33a; }
+
+/* ---------- подвал: адрес и реквизиты как в Meta ---------- */
+.footer__hint { color: var(--ink); max-width: 46ch; }
+.req-meta { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s-4) var(--s-6); font-size: var(--t-small); }
+.req-meta dt { color: var(--muted); margin-bottom: var(--s-1); }
+.req-meta dd { margin: 0; color: var(--ink); }
+.req-meta a:hover { color: var(--action); }
+.req-meta > div:nth-child(2) { grid-row: span 2; }
+.footer__contacts { display: grid; gap: var(--s-2); font-size: var(--t-body) !important; color: var(--ink); }
+@media (max-width: 639px) { .req-meta { grid-template-columns: 1fr; } .req-meta > div:nth-child(2) { grid-row: auto; } }
+
+/* ---------- текстовые страницы: услуги, города, сравнение, политика ---------- */
+.crumbs { display: flex; flex-wrap: wrap; gap: var(--s-2); font-size: var(--t-small); color: var(--muted); margin-bottom: var(--s-5); }
+.crumbs a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
+.crumbs a:hover { color: var(--action); }
+.prose { max-width: 72ch; color: var(--ink); }
+.prose > * + * { margin-top: var(--s-4); }
+.prose h2 { font: var(--display-weight) var(--t-h3, 28px)/1.2 var(--font-display); letter-spacing: var(--display-tracking); margin-top: var(--s-8); }
+.prose h3 { font-size: var(--t-card, 20px); font-weight: 500; margin-top: var(--s-6); }
+.prose ul, .prose ol { padding-left: 1.25em; display: grid; gap: var(--s-2); }
+.prose ul { list-style: disc; }
+.prose ol { list-style: decimal; }
+.prose a, .page-text a:not(.btn) { text-decoration: underline; text-underline-offset: 3px; }
+.prose table { width: 100%; border-collapse: collapse; font-size: var(--t-small); }
+.prose th, .prose td { text-align: left; vertical-align: top; padding: var(--s-3); border-bottom: 1px solid var(--line); }
+.table-wrap { overflow-x: auto; }
+.compare { width: 100%; border-collapse: collapse; }
+.compare th, .compare td { text-align: left; vertical-align: top; padding: var(--s-4) var(--s-3); border-bottom: 1px solid var(--line); color: var(--ink); }
+.compare thead th { font-weight: 500; color: var(--muted); font-size: var(--t-small); }
+.compare tbody th { font-weight: 500; }
+@media (max-width: 639px) {
+  .compare thead { display: none; }
+  .compare tr { display: grid; gap: var(--s-2); padding: var(--s-4) 0; border-bottom: 1px solid var(--line); }
+  .compare th, .compare td { padding: 0; border: 0; }
+  .compare td::before { content: attr(data-label) ": "; color: var(--muted); }
+}
+
+/* ---------- гарантии: три карточки столбиком рядом с принципами ---------- */
+.guarantee-list { display: grid; gap: var(--s-5); }
+
+/* ---------- калькулятор: крупная сумма (перекрывает .card > p) ---------- */
+.calc-result > .calc-result__sum { font: var(--display-weight) var(--t-h2)/1.1 var(--font-display); letter-spacing: var(--display-tracking); color: var(--ink); }
+
+/* ---------- финальный экран: что будет после сообщения ---------- */
+.next-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-6); margin-top: auto; padding-top: var(--s-6); }
+.next-steps h3 { font-size: var(--t-card, 20px); font-weight: 500; margin: var(--s-4) 0 var(--s-2); }
+.next-steps p { color: var(--ink); max-width: 36ch; }
+@media (max-width: 1023px) { .next-steps { grid-template-columns: 1fr; gap: var(--s-5); } }
+
+/* ---------- переписка в WhatsApp: клиент ждёт ответа ---------- */
+.wa-chat { width: min(100%, 420px); background: #efe7dc; border-radius: 16px; overflow: hidden; font: 14px/1.4 var(--font-text); color: #111b21;
+  border: 1px solid color-mix(in oklab, var(--p-ink) 12%, transparent); box-shadow: 0 1px 2px rgba(11, 42, 74, .06), 0 12px 32px rgba(11, 42, 74, .08); }
+.wa-chat__head { display: flex; align-items: center; gap: 12px; padding: 12px 16px; background: #fff; border-bottom: 1px solid rgba(17, 27, 33, .08); }
+.wa-chat__head img { margin-left: auto; }
+.wa-chat__av { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; font-size: 13px; font-weight: 500; background: #d9e7f2; color: var(--p-ink); }
+.wa-chat__who { display: grid; }
+.wa-chat__who b { font-weight: 500; }
+.wa-chat__who small { font-size: 12px; color: #667781; }
+.wa-chat__body { display: grid; gap: 8px; padding: 16px; }
+.wa-chat__day { justify-self: center; font-size: 12px; padding: 4px 10px; border-radius: 8px; background: #fff; color: #54656f; }
+.wa-msg { justify-self: start; max-width: 85%; padding: 8px 10px 6px; border-radius: 10px; background: #fff; box-shadow: 0 1px 0 rgba(17, 27, 33, .08); }
+.wa-msg time { display: block; text-align: right; font-size: 11px; color: #667781; margin-top: 2px; }
+.wa-msg--me { justify-self: end; background: #d9fdd3; }
+.wa-chat__gap { justify-self: center; display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 500; color: #8a3b12; margin: 6px 0; }
+
+/* ---------- калькулятор: панель результата ---------- */
+.calc-visual { flex-direction: column; align-items: stretch; justify-content: center; gap: var(--s-5); }
+.calc-panel { display: grid; gap: var(--s-3); padding: var(--s-6); background: #fff; border-radius: 12px; color: var(--p-ink);
+  border: 1px solid color-mix(in oklab, var(--p-ink) 12%, transparent); box-shadow: 0 1px 2px rgba(11, 42, 74, .06), 0 12px 32px rgba(11, 42, 74, .08); }
+.calc-panel__label { color: var(--p-muted); font-size: var(--t-body); }
+.calc-panel__sum { font: var(--display-weight) var(--t-h2)/1.1 var(--font-display); letter-spacing: var(--display-tracking); font-variant-numeric: tabular-nums; }
+.calc-panel__dots { width: 100%; height: auto; margin: var(--s-2) 0; }
+.calc-panel__dots rect { fill: color-mix(in oklab, var(--p-ink) 14%, transparent); }
+.calc-panel__dots rect.is-lost { fill: #f2a33a; }
+.calc-panel__meta { font-size: var(--t-body); line-height: 1.5; }
+.calc-visual > .btn { align-self: flex-start; }
+@media (max-width: 639px) { .calc-panel { padding: var(--s-5); } .calc-visual > .btn { align-self: stretch; } }
+
+/* ---------- гарантии: страница договора ---------- */
+.contract { width: min(100%, 440px); background: #fff; border-radius: 6px; padding: 28px 28px 24px; display: grid; gap: 12px;
+  font: 13px/1.55 var(--font-text); color: #1d2733; box-shadow: 0 1px 2px rgba(11, 42, 74, .06), 0 16px 40px rgba(11, 42, 74, .12); }
+.contract__top { display: flex; justify-content: space-between; font-size: 12px; color: #6b7785; padding-bottom: 10px; border-bottom: 1px solid #e6e8eb; }
+.contract__title { font-weight: 600; font-size: 15px; margin-top: 4px; }
+.contract b { font-weight: 600; }
+.contract__sign { display: flex; justify-content: space-between; gap: 16px; margin-top: 12px; padding-top: 14px; border-top: 1px dashed #c9ced4; font-size: 12px; color: #6b7785; }
+
+/* ---------- пакеты и вопросы: значки каналов ---------- */
+.plan__icons { display: flex; gap: var(--s-2); margin-top: var(--s-4); }
+.plan__icons img { width: 24px; height: 24px; }
+.faq-ask { display: flex; align-items: center; gap: var(--s-3); }
+
+/* ---------- узкие телефоны: длинная кнопка не выходит за экран ---------- */
+@media (max-width: 639px) {
+  .closing__cta .btn--xl { padding-inline: var(--s-4); }
+  .board { gap: 6px; }
+  .board__col { padding: 6px; }
+  .board__head span { display: none; }
+}
+@media (max-width: 359px) {
+  .btn { white-space: normal; height: auto; min-height: var(--btn-h); padding-block: 10px; text-align: center; line-height: 1.25; }
+  .closing__cta .btn--xl { font-size: 17px; }
+}
+
+/* ---------- ровные края: текстовая вторая кнопка без отступа слева ---------- */
+.btn-row > .btn--secondary { padding-left: 0; }
+.faq a:not(.btn, .link) { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line-strong); }
+.faq a:not(.btn, .link):hover { text-decoration-color: currentColor; }
+
+/* ---------- вопросы: шесть ответов в две колонки ---------- */
+.faq-head { margin-bottom: var(--s-7); }
+@media (min-width: 1024px) { .faq--cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gutter); } }
+
+/* ---------- телефон: блоки длиннее экрана занимают ровно два экрана ---------- */
+@media (max-width: 639px) { #leaks, #calc, #check, #services, #process, #pricing, #guarantees, #faq { --hm: 2; } }
+@media (max-width: 639px) { .req-meta a { display: inline-flex; align-items: center; min-height: 44px; } }
+
+/* ---------- финальная кнопка на планшете во всю ширину ---------- */
+@media (min-width: 640px) and (max-width: 1023px) { .closing__cta.close--type > .btn--xl { width: 100%; } }
+
+/* ---------- ссылки подвала на планшете в две колонки ---------- */
+@media (max-width: 1023px) { .footer__nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-3) var(--gutter); } }
+
+/* =====================================================================================
+   Текстовые страницы (услуги, города, сравнение, политика, 404): <html data-page="text">.
+   Разделы здесь по содержанию, а не по экранам: высота и отступы свои, сетка и токены системы.
+   ===================================================================================== */
+html[data-page="text"] main > :is(section, .section) { height: auto; min-height: 0; padding: var(--s-9) 0; display: block; }
+@media (max-width: 639px) { html[data-page="text"] main > :is(section, .section) { padding: var(--s-8) 0; } }
+html[data-page="text"] main > :is(section, .section) > .wrap { height: auto; display: block; }
+html[data-page="text"] .section-head { margin-bottom: var(--s-7); }
+html[data-page="text"] .section-head > p, .muted-lead { color: var(--ink); font-size: var(--t-lead, 20px); line-height: 1.5; max-width: 62ch; }
+
+/* первый экран страницы: хлебные крошки, заголовок, подзаголовок, кнопки */
+.page-hero { padding: calc(var(--nav) + var(--s-8)) 0 var(--s-8); }
+.page-hero h1 { font: var(--display-weight) var(--t-h1)/1.05 var(--font-display); letter-spacing: var(--display-tracking-xl); max-width: 18ch; margin-top: var(--s-4); }
+.page-hero .hero__kicker + h1 { margin-top: var(--s-4); }
+.page-hero .t-lead { margin-top: var(--s-5); max-width: 58ch; color: var(--ink); }
+.page-hero .btn-row { margin-top: var(--s-6); }
+.trust { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-6); margin-top: var(--s-6); color: var(--ink); }
+.trust li { display: inline-flex; align-items: center; gap: var(--s-2); }
+.trust svg { width: 18px; height: 18px; color: var(--muted); }
+
+/* карточки в 2, 3 и 4 колонки на сетке системы */
+@media (min-width: 640px) { :is(.grid-2, .grid-3, .grid-4) > * { grid-column: span 6; } }
+@media (min-width: 1024px) { .grid-3 > * { grid-column: span 4; } .grid-4 > * { grid-column: span 3; } }
+html[data-page="text"] .card { display: flex; flex-direction: column; gap: var(--s-3); }
+html[data-page="text"] .card > p { color: var(--ink); }
+.card .icon { width: 44px; height: 44px; border-radius: var(--r-sm); display: grid; place-items: center; background: color-mix(in oklab, var(--ink) 7%, transparent); color: var(--ink); }
+.card .icon svg { width: 22px; height: 22px; }
+a.card-link { color: inherit; transition: transform var(--dur, .2s) var(--ease, ease), border-color var(--dur, .2s); }
+a.card-link:hover { border-color: var(--line-strong); }
+a.card-link h3 { text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--line-strong); }
+
+/* две колонки: заголовок слева, список справа */
+.two-col { display: grid; gap: var(--s-6); }
+html[data-page="text"] main > section > .wrap.two-col { display: grid; }
+@media (min-width: 1024px) { .two-col { grid-template-columns: 5fr 6fr; column-gap: calc(var(--gutter) + 8.33%); align-items: start; } }
+
+/* списки с галочками: значок системы (.checks), крупный вариант для «признаков» */
+.checks-lg li { font-size: var(--t-lead, 20px); line-height: 1.45; padding-bottom: var(--s-3); border-bottom: 1px solid var(--line); color: var(--ink); }
+.checks-lg li::before { margin-top: 5px; }
+.checks li { color: var(--ink); }
+
+/* нумерованные ошибки и шаги */
+.numbered { counter-reset: n; display: grid; gap: var(--s-5); }
+@media (min-width: 1024px) { .numbered { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gutter); } }
+.numbered li { counter-increment: n; position: relative; padding-left: 52px; }
+.numbered li::before { content: counter(n); position: absolute; left: 0; top: 0; width: 32px; height: 32px; border-radius: 999px; display: grid; place-items: center; font-weight: 500; font-size: 14px; background: color-mix(in oklab, var(--ink) 8%, transparent); }
+.numbered h3, .step h3 { font-size: var(--t-card, 20px); font-weight: 500; margin-bottom: var(--s-2); }
+.numbered p, .step p { color: var(--ink); }
+.steps { display: grid; gap: var(--s-5); counter-reset: s; }
+@media (min-width: 640px) { .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gutter); } }
+@media (min-width: 1024px) { .steps-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+.step { padding-top: var(--s-4); border-top: 2px solid var(--ink); }
+.step .when { display: block; font-size: var(--t-label); color: var(--muted); margin-bottom: var(--s-2); }
+.step svg { display: none; }
+
+/* пакеты на страницах услуг */
+.plans { display: grid; gap: var(--gutter); }
+@media (min-width: 1024px) { .plans-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.plan .sub { color: var(--muted); }
+.plan .term { font: var(--display-weight) var(--t-h3, 28px)/1.2 var(--font-display); letter-spacing: var(--display-tracking); }
+.plan .term svg { display: none; }
+.plan .limits { font-size: var(--t-small); color: var(--muted); }
+.plan .btn { align-self: flex-start; margin-top: auto; }
+.plan.featured { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.badge { align-self: flex-start; font-size: var(--t-label); font-weight: 500; padding: 4px 10px; border-radius: 999px; background: var(--ink); color: var(--bg); }
+
+/* ссылки на соседние страницы и примечания */
+.link-row { margin-top: var(--s-7); color: var(--ink); line-height: 2; }
+.link-row a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line-strong); }
+.link-row a:hover { text-decoration-color: currentColor; }
+.muted-note { margin-top: var(--s-6); color: var(--muted); max-width: 72ch; }
+.muted-note a { text-decoration: underline; text-underline-offset: 3px; }
+.nowrap { white-space: nowrap; }
+
+/* политика и 404: документ */
+main.doc { padding: calc(var(--nav) + var(--s-8)) 0 var(--s-9); }
+main.doc .wrap { max-width: calc(760px + 2 * var(--gut)); }
+main.doc h1 { font: var(--display-weight) var(--t-h2)/1.1 var(--font-display); letter-spacing: var(--display-tracking); margin-top: var(--s-5); }
+main.doc .meta { color: var(--muted); margin-top: var(--s-3); }
+main.doc h2 { font: var(--display-weight) var(--t-h3, 28px)/1.2 var(--font-display); letter-spacing: var(--display-tracking); margin-top: var(--s-8); }
+main.doc p, main.doc li { color: var(--ink); margin-top: var(--s-3); max-width: 72ch; }
+main.doc ul { list-style: disc; padding-left: 1.25em; }
+main.doc table { width: 100%; border-collapse: collapse; margin-top: var(--s-4); font-size: var(--t-small); }
+main.doc th, main.doc td { text-align: left; vertical-align: top; padding: var(--s-3); border-bottom: 1px solid var(--line); }
+main.doc th { font-weight: 500; color: var(--muted); width: 40%; }
+main.doc a:not(.btn) { text-decoration: underline; text-underline-offset: 3px; }
+main.doc .back { display: inline-flex; align-items: center; gap: var(--s-2); min-height: 44px; text-decoration: none; color: var(--muted); }
+main.doc .btn { margin-top: var(--s-6); }
+
+/* ---------- подвал на телефоне: одним потоком на два экрана, шаги только на больших экранах ---------- */
+@media (max-width: 639px) {
+  footer.closing.g2 { --hm: 2; }
+  footer.closing.g2 > .wrap { display: flex; flex-direction: column; row-gap: var(--s-8); }
+  .next-steps { display: none; }
+  .footer__nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* ---------- «Процесс» на телефоне: шаги стоят столбиком, картинки чуть выше, блок ровно два экрана ---------- */
+@media (max-width: 639px) {
+  main > #process:not(.is-live) { min-height: calc(2 * 100vh); min-height: calc(2 * 100lvh); }
+  #process .mo-pc__visual.mo-pc__visual--lit { aspect-ratio: 21 / 20; }
+}
+
+/* ---------- калькулятор: одна широкая панель, поля слева, результат справа ---------- */
+.calc-frame { display: grid; gap: var(--s-7); align-items: center; padding: var(--s-8); }
+@media (min-width: 1024px) { .calc-frame { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--s-9); } }
+@media (max-width: 639px) { .calc-frame { padding: var(--s-5) var(--s-4); gap: var(--s-6); align-content: space-between; } }
+.calc-out { display: grid; gap: var(--s-5); justify-items: start; }
+.calc-out .calc-panel { width: 100%; }
+@media (max-width: 639px) { .calc-out > .btn { justify-self: stretch; } }
+
+/* ---------- проверка: две карточки с картинками на панели ---------- */
+#check .panel { --p-h: 400px; display: flex; align-items: flex-start; justify-content: center; padding: var(--s-6) var(--s-5) 0; background: color-mix(in oklab, var(--p-ink) 6%, var(--p-bg)); }
+#check .panel .leak-card { width: min(100%, 420px); }
+#check .panel .ui-checks { width: min(100%, 360px); }
+@media (max-width: 639px) { #check .panel { --p-h: 430px; padding: var(--s-4) var(--s-3) 0; } }
+
+/* ---------- гарантии: пункт договора на панели каждой карточки ---------- */
+#guarantees .panel { --p-h: 230px; display: flex; align-items: flex-start; justify-content: center; padding: var(--s-6) var(--s-5) 0; background: color-mix(in oklab, var(--p-ink) 6%, var(--p-bg)); }
+.contract--clause { width: 100%; max-width: 320px; padding: 18px 20px; gap: 10px; }
+@media (max-width: 639px) { #guarantees .panel { --p-h: 260px; } }
+
+/* ---------- правки раскладки ---------- */
+.calc-frame::before { display: none; }
+@media (min-width: 1024px) { .faq--cols > .faq__item:nth-child(2) { padding-top: 0; } }
+#check .panel { --p-h: 360px; }
+#guarantees .panel { --p-h: 340px; align-items: center; padding: var(--s-5); }
+.contract--clause { max-width: 340px; padding: 22px 24px; font-size: 14px; line-height: 1.6; }
+
+/* ---------- калькулятор: поля на странице, результат в рамке справа ---------- */
+.calc-visual { flex-direction: column; align-items: stretch; justify-content: center; gap: var(--s-5); }
+.calc-visual > .btn { align-self: flex-start; }
+@media (max-width: 1023px) {
+  #calc .grid.fill { display: flex; flex-direction: column; gap: var(--s-7); }
+  #calc .grid.fill > .calc-visual { flex: 1 1 auto; }
+}
+@media (max-width: 639px) {
+  .calc-panel { padding: var(--s-4); min-width: 0; }
+  .calc-panel__sum { font-size: 28px; }
+  .calc-visual > .btn { align-self: stretch; }
+}
+#check .panel { --p-h: 300px; }
+#check .panel > * { -webkit-mask: linear-gradient(to bottom, #000 calc(100% - 56px), transparent); mask: linear-gradient(to bottom, #000 calc(100% - 56px), transparent); }
+@media (max-width: 639px) { #check .panel { --p-h: 440px; } }
+@media (max-width: 639px) { #guarantees .panel { --p-h: 310px; } }

@@ -1,0 +1,27 @@
+[
+  {
+    "check": "street-number",
+    "target": "script[type=\"application/ld+json\"]",
+    "reason": "The client must show the exact registered address with house number (Meta business verification and Wazzup WhatsApp API rules); the schema.org block repeats it for Google."
+  },
+  {
+    "check": "postcode",
+    "target": "script[type=\"application/ld+json\"]",
+    "reason": "The postcode 050042 is part of the registered address the client's Meta business portfolio lists; the brief asks for it one to one."
+  },
+  {
+    "check": "company-number",
+    "target": "script[type=\"application/ld+json\"]",
+    "reason": "The taxpayer number 991214300516 is required in the requisites by the brief (Meta business portfolio, Wazzup verification)."
+  },
+  {
+    "check": "phone-number",
+    "target": "div.nav__actions",
+    "reason": "The brief gives the company's working phone +77007759815 and asks for it on the site; Wazzup verification requires a working phone."
+  },
+  {
+    "check": "hero-lines",
+    "target": "section.hero h1",
+    "reason": "The h1 is final: «Внедрение amoCRM и Битрикс24», 28 characters, three lines at 1440 and 390. Onest is the one dealt-list face that draws Cyrillic, so the next pairing cannot be taken."
+  }
+]

@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-type="service" data-radius="soft" data-buttons="arrow" data-motion data-page="text">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Подключение WhatsApp к amoCRM и Битрикс24 — Lotsman Analytics</title>
   <meta name="description" content="Подключим WhatsApp и Instagram к amoCRM или Битрикс24 через Wazzup: каждое сообщение — сделка в CRM, переписка в карточке клиента, шаблоны WhatsApp Business API и ИИ-ассистент. Казахстан.">
   <meta property="og:title" content="WhatsApp и Instagram в amoCRM и Битрикс24">
@@ -38,20 +38,19 @@
 <body>
 {{inc:header}}
 
-<main id="main">
-  <section class="hero page-hero">
-    {{ray}}
+<main id="top">
+  <section class="page-hero">
     <div class="wrap">
       <div class="hero-copy">
-        <nav class="crumbs enter" style="--d: 0" aria-label="Навигация"><a href="/">Главная</a><span aria-hidden="true">/</span><span>WhatsApp в CRM</span></nav>
-        <span class="eyebrow enter" style="--d: 0">Интеграция мессенджеров с CRM</span>
-        <h1 class="enter" style="--d: 1">WhatsApp и Instagram <em>в amoCRM и Битрикс24</em></h1>
-        <p class="lead enter" style="--d: 2">Подключим мессенджеры к CRM так, чтобы каждое сообщение клиента сразу становилось сделкой, менеджеры отвечали прямо из CRM, а переписка оставалась у компании, даже если сотрудник уволится.</p>
-        <div class="hero-actions enter" style="--d: 3">
-          <a class="btn btn-primary btn-shine" href="{{walink:Здравствуйте! Хочу подключить WhatsApp к CRM}}" target="_blank" rel="noopener">{{wa}} Подключить WhatsApp к CRM</a>
-          <a class="btn btn-ghost" href="/#check">Бесплатная проверка продаж</a>
+        <nav class="crumbs" aria-label="Навигация"><a href="/">Главная</a><span aria-hidden="true">/</span><span>WhatsApp в CRM</span></nav>
+        <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>Интеграция мессенджеров с CRM</p>
+        <h1>WhatsApp и Instagram <span class="muted">в amoCRM и Битрикс24</span></h1>
+        <p class="t-lead">Подключим мессенджеры к CRM так, чтобы каждое сообщение клиента сразу становилось сделкой, менеджеры отвечали прямо из CRM, а переписка оставалась у компании, даже если сотрудник уволится.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="{{walink:Здравствуйте! Хочу подключить WhatsApp к CRM}}" target="_blank" rel="noopener">Подключить WhatsApp к CRM</a>
+          <a class="btn btn--secondary" href="/#check">Бесплатная проверка продаж</a>
         </div>
-        <ul class="trust enter" style="--d: 4">
+        <ul class="trust">
           <li>{{i:check:16}} amoCRM и Битрикс24</li>
           <li>{{i:check:16}} WhatsApp Business API</li>
           <li>{{i:check:16}} Instagram Direct</li>
@@ -62,38 +61,37 @@
 
   <section class="section" id="benefits" aria-labelledby="benefits-title">
     <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow">Что это даёт</span>
+      <div class="section-head">
         <h2 id="benefits-title">Зачем подключать WhatsApp к CRM</h2>
         <p>Клиенты пишут в WhatsApp. Пока переписка живёт в телефонах менеджеров, часть заявок теряется незаметно.</p>
       </div>
-      <div class="grid grid-3" data-stagger>
-        <article class="card" data-reveal>
+      <div class="grid grid-3">
+        <article class="card">
           <div class="icon">{{i:inbox}}</div>
           <h3>Ни одной потерянной заявки</h3>
           <p>Каждое новое сообщение создаёт сделку с ответственным менеджером и задачей ответить.</p>
         </article>
-        <article class="card" data-reveal>
+        <article class="card">
           <div class="icon">{{i:lock}}</div>
           <h3>Переписка у компании</h3>
           <p>История диалога хранится в карточке клиента. Ушёл менеджер — клиенты и переписка остались.</p>
         </article>
-        <article class="card" data-reveal>
+        <article class="card">
           <div class="icon">{{i:users}}</div>
           <h3>Один номер на всю команду</h3>
           <p>Менеджеры работают с общего номера WhatsApp прямо из CRM, а не со своих телефонов.</p>
         </article>
-        <article class="card" data-reveal>
+        <article class="card">
           <div class="icon">{{i:clock-alert}}</div>
           <h3>Скорость ответа под контролем</h3>
           <p>CRM ставит задачу ответить, а «Маяк» сообщает руководителю, если клиент ждёт ответа слишком долго.</p>
         </article>
-        <article class="card" data-reveal>
+        <article class="card">
           <div class="icon">{{i:bot}}</div>
           <h3>ИИ-ассистент</h3>
           <p>Отвечает клиентам в WhatsApp и Instagram, уточняет задачу и передаёт менеджеру готовую заявку.</p>
         </article>
-        <article class="card" data-reveal>
+        <article class="card">
           <div class="icon">{{i:camera}}</div>
           <h3>Instagram там же</h3>
           <p>Сообщения из Instagram Direct тоже попадают в CRM — все каналы в одном окне.</p>
@@ -102,14 +100,13 @@
     </div>
   </section>
 
-  <section class="section alt" id="api" aria-labelledby="api-title">
+  <section class="section ground-surface" id="api" aria-labelledby="api-title">
     <div class="wrap two-col">
-      <div data-reveal>
-        <span class="eyebrow">Как это устроено</span>
+      <div>
         <h2 id="api-title">Что важно знать про WhatsApp Business API</h2>
         <p class="muted-lead">Подключаем мессенджеры через Wazzup — сервис, который связывает WhatsApp и Instagram с amoCRM и Битрикс24. Для рассылок и сообщений по шаблонам подключаем официальный WhatsApp Business API. Мы сами прошли этот путь для своего номера и знаем подводные камни.</p>
       </div>
-      <ul class="checks checks-lg" data-reveal>
+      <ul class="checks checks-lg">
         <li><b>Окно 24 часа.</b> После сообщения клиента можно отвечать свободным текстом 24 часа. Дальше — только заранее одобренными шаблонами.</li>
         <li><b>Шаблоны проходят модерацию Meta.</b> Meta нередко отклоняет шаблоны со ссылками, поэтому тексты составляем так, чтобы их одобрили.</li>
         <li><b>Нужна проверка компании в Meta.</b> На сайте должны быть реквизиты, совпадающие с бизнес-портфолио, и политика конфиденциальности. Помогаем подготовить.</li>
@@ -120,61 +117,57 @@
 
   <section class="section" id="process" aria-labelledby="process-title">
     <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow">Как подключаем</span>
+      <div class="section-head">
         <h2 id="process-title">Как проходит подключение</h2>
       </div>
       <ol class="steps steps-5">
-        <li class="step" data-reveal><div><span class="when">Шаг 1</span><h3>Разбираем задачу</h3><p>Сколько номеров и менеджеров, нужны ли рассылки, какая у вас CRM.</p></div></li>
-        <li class="step" data-reveal><div><span class="when">Шаг 2</span><h3>Подключаем Wazzup к CRM</h3><p>Номер WhatsApp и Instagram связываем с amoCRM или Битрикс24.</p></div></li>
-        <li class="step" data-reveal><div><span class="when">Шаг 3</span><h3>Настраиваем воронку</h3><p>Новые сообщения становятся сделками, менеджеры получают задачи ответить.</p></div></li>
-        <li class="step" data-reveal><div><span class="when">Шаг 4</span><h3>Шаблоны и ИИ-ассистент</h3><p>Готовим шаблоны сообщений и, в пакете «Лоцман 7», подключаем ИИ-ассистента.</p></div></li>
-        <li class="step" data-reveal><div><span class="when">Шаг 5</span><h3>Обучаем менеджеров</h3><p>Показываем, как вести переписку из CRM, и проверяем на тестовой заявке.</p></div></li>
+        <li class="step"><div><span class="when">Шаг 1</span><h3>Разбираем задачу</h3><p>Сколько номеров и менеджеров, нужны ли рассылки, какая у вас CRM.</p></div></li>
+        <li class="step"><div><span class="when">Шаг 2</span><h3>Подключаем Wazzup к CRM</h3><p>Номер WhatsApp и Instagram связываем с amoCRM или Битрикс24.</p></div></li>
+        <li class="step"><div><span class="when">Шаг 3</span><h3>Настраиваем воронку</h3><p>Новые сообщения становятся сделками, менеджеры получают задачи ответить.</p></div></li>
+        <li class="step"><div><span class="when">Шаг 4</span><h3>Шаблоны и ИИ-ассистент</h3><p>Готовим шаблоны сообщений и, в пакете «Лоцман 7», подключаем ИИ-ассистента.</p></div></li>
+        <li class="step"><div><span class="when">Шаг 5</span><h3>Обучаем менеджеров</h3><p>Показываем, как вести переписку из CRM, и проверяем на тестовой заявке.</p></div></li>
       </ol>
     </div>
   </section>
 
-  <section class="section alt" id="faq" aria-labelledby="faq-title">
+  <section class="section ground-surface" id="faq" aria-labelledby="faq-title">
     <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow">Вопросы и ответы</span>
+      <div class="section-head">
         <h2 id="faq-title">Вопросы о WhatsApp в CRM</h2>
       </div>
-      <div class="faq" data-stagger>
-        <details data-reveal>
+      <div class="faq">
+        <details>
           <summary>Можно ли подключить обычный WhatsApp, без Business API?</summary>
           <p>Да, можно подключить и обычный номер WhatsApp, и официальный WhatsApp Business API. Какой вариант нужен вам, разберём на бесплатной консультации: это зависит от числа сообщений и от того, делаете ли вы рассылки.</p>
         </details>
-        <details data-reveal>
+        <details>
           <summary>Что такое окно 24 часа в WhatsApp Business API?</summary>
           <p>После того как клиент написал вам, 24 часа можно отвечать ему любым текстом. Когда окно закрылось, написать первым можно только заранее одобренным шаблоном.</p>
         </details>
-        <details data-reveal>
+        <details>
           <summary>Сколько стоит Wazzup?</summary>
           <p>Wazzup оплачивается отдельно по тарифам Wazzup, 100% до подключения. Подскажем, какой тариф подходит под число ваших номеров и менеджеров.</p>
         </details>
-        <details data-reveal>
+        <details>
           <summary>Сколько номеров и каналов можно подключить?</summary>
           <p>Число каналов зависит от тарифа Wazzup. В пакете «Лоцман 7» настраиваем до 4 каналов заявок.</p>
         </details>
-        <details data-reveal>
+        <details>
           <summary>Можно ли подключить WhatsApp к Битрикс24?</summary>
           <p>Да. Wazzup работает и с amoCRM, и с Битрикс24, поэтому подключаем WhatsApp и Instagram к обеим системам.</p>
         </details>
-        <details data-reveal>
+        <details>
           <summary>Будет ли ИИ-ассистент отвечать клиентам в WhatsApp?</summary>
           <p>Да, в пакете «Лоцман 7». Сначала ассистент работает в режиме подсказок: пишет черновики, а менеджер отправляет их сам. Если клиент просит живого человека, сразу подключается менеджер.</p>
         </details>
       </div>
-      <p class="link-row" data-reveal>Ещё по теме: <a href="/amocrm/">Внедрение amoCRM</a> · <a href="/bitrix24/">Внедрение Битрикс24</a> · <a href="/crm/">Как подключить CRM</a></p>
+      <p class="link-row">Ещё по теме: <a href="/amocrm/">Внедрение amoCRM</a> · <a href="/bitrix24/">Внедрение Битрикс24</a> · <a href="/crm/">Как подключить CRM</a></p>
     </div>
   </section>
 
-  {{inc:cta}}
 </main>
 
 {{inc:footer}}
 
-{{inc:mcta}}
 </body>
 </html>
