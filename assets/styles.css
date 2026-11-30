@@ -2068,3 +2068,301 @@ ul {
     mask-image: none;
   }
 }
+
+/* ==========================================================================
+   Страницы услуг (amoCRM, Битрикс24, CRM, WhatsApp, сравнение)
+   ========================================================================== */
+.hero.page-hero {
+  padding: 28px 0 52px;
+}
+.page-hero .hero-copy {
+  max-width: 860px;
+}
+.page-hero h1 {
+  font-size: clamp(30px, 6.6vw, 50px);
+}
+@media (min-width: 980px) {
+  .hero.page-hero {
+    padding: 44px 0 80px;
+  }
+  .page-hero .wrap {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+  margin-bottom: 18px;
+  font-size: 13.5px;
+  color: var(--on-dark-2);
+}
+.crumbs a {
+  color: var(--on-dark-2);
+  text-decoration: none;
+}
+.crumbs a:hover {
+  color: var(--on-dark);
+  text-decoration: underline;
+}
+.crumbs span:last-child {
+  color: var(--on-dark);
+}
+
+/* Две колонки: заголовок слева, список справа */
+.two-col {
+  display: grid;
+  gap: 24px;
+}
+.two-col h2 {
+  font-size: clamp(26px, 5vw, 38px);
+  font-weight: 700;
+}
+@media (min-width: 900px) {
+  .two-col {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 56px;
+    align-items: start;
+  }
+}
+.muted-lead {
+  margin: 14px 0 0;
+  font-size: 17px;
+  color: var(--ink-2);
+}
+.checks-lg {
+  gap: 14px;
+}
+.checks-lg li {
+  font-size: 16.5px;
+  padding: 16px 18px 16px 48px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+.checks-lg li::before {
+  left: 16px;
+  top: 18px;
+}
+.checks-lg b {
+  color: var(--ink);
+}
+
+/* Нумерованный список ошибок */
+.numbered {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+  counter-reset: n;
+}
+@media (min-width: 900px) {
+  .numbered {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.numbered li {
+  counter-increment: n;
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  column-gap: 16px;
+  padding: 20px;
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+.numbered li::before {
+  content: counter(n);
+  grid-row: span 2;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--bad-bg);
+  color: var(--bad-ink);
+  font-family: var(--display);
+  font-weight: 700;
+}
+.numbered h3 {
+  font-size: 17px;
+  margin-bottom: 4px;
+}
+.numbered p {
+  margin: 0;
+  color: var(--ink-2);
+}
+
+/* Два пакета рядом */
+@media (min-width: 900px) {
+  .plans.plans-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 920px;
+  }
+}
+
+/* Пять шагов — одной колонкой */
+@media (min-width: 1000px) {
+  .steps.steps-5 {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+    grid-auto-flow: row;
+    max-width: 760px;
+  }
+  .steps.steps-5 .step:nth-child(4)::after {
+    display: block;
+  }
+  .steps.steps-5 .step:last-child::after {
+    display: none;
+  }
+}
+
+/* Ссылки на соседние страницы */
+.link-row {
+  margin: 24px 0 0;
+  font-size: 15.5px;
+  color: var(--muted);
+  line-height: 1.8;
+}
+.link-row a,
+.card p a,
+.muted-note a,
+.faq p a,
+.prose a {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration-color: var(--line-strong);
+}
+.link-row a:hover,
+.card p a:hover,
+.muted-note a:hover,
+.faq p a:hover,
+.prose a:hover {
+  text-decoration-color: currentColor;
+}
+.card-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+.card-link h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.card-link h3 svg {
+  color: var(--muted);
+  transition: transform 0.2s ease;
+}
+.card-link:hover h3 svg {
+  transform: translateX(4px);
+}
+
+/* Таблица сравнения */
+.table-wrap {
+  overflow-x: auto;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.compare {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  font-size: 15.5px;
+}
+.compare th,
+.compare td {
+  text-align: left;
+  vertical-align: top;
+  padding: 14px 18px;
+  border-top: 1px solid var(--line);
+}
+.compare thead th {
+  border-top: 0;
+  font-family: var(--display);
+  font-size: 17px;
+  color: var(--ink);
+  background: var(--soft);
+}
+.compare tbody th {
+  width: 26%;
+  color: var(--muted);
+  font-weight: 600;
+}
+.compare td {
+  color: var(--ink-2);
+}
+
+/* Текст статьи */
+.prose {
+  max-width: calc(760px + var(--gutter) * 2);
+}
+.prose h2 {
+  font-size: clamp(22px, 4vw, 28px);
+  margin: 36px 0 12px;
+}
+.prose h2:first-child {
+  margin-top: 0;
+}
+.prose p,
+.prose li {
+  color: var(--ink-2);
+  font-size: 16.5px;
+}
+.prose ul {
+  padding-left: 22px;
+  margin: 0 0 12px;
+}
+.prose li {
+  margin-bottom: 8px;
+}
+/* На телефоне таблица сравнения складывается в карточки */
+@media (max-width: 640px) {
+  .table-wrap {
+    overflow: visible;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+  .compare {
+    min-width: 0;
+  }
+  .compare thead {
+    display: none;
+  }
+  .compare,
+  .compare tbody,
+  .compare tr,
+  .compare th,
+  .compare td {
+    display: block;
+    width: auto;
+  }
+  .compare tr {
+    margin-bottom: 12px;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--line);
+    background: var(--surface);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .compare tbody th {
+    width: auto;
+    border-top: 0;
+    background: var(--soft);
+    color: var(--ink);
+    font-family: var(--display);
+  }
+  .compare td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--muted);
+    margin-bottom: 2px;
+  }
+}
