@@ -28,6 +28,8 @@ const PAGES = [
   ["crm.html", "crm/index.html"],
   ["whatsapp-crm.html", "whatsapp-crm/index.html"],
   ["amocrm-ili-bitrix24.html", "amocrm-ili-bitrix24/index.html"],
+  ["almaty.html", "almaty/index.html"],
+  ["astana.html", "astana/index.html"],
 ];
 
 const icon = (name, size = 22) => {

@@ -2366,3 +2366,6 @@ ul {
     margin-bottom: 2px;
   }
 }
+.eyebrow svg {
+  flex: none;
+}

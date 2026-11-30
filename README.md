@@ -28,6 +28,8 @@
 | `/crm/`                  | подключить CRM, CRM-система для бизнеса                       |
 | `/whatsapp-crm/`         | подключить WhatsApp к amoCRM / Битрикс24, Wazzup              |
 | `/amocrm-ili-bitrix24/`  | amoCRM или Битрикс24, что выбрать                             |
+| `/almaty/`               | внедрение amoCRM / Битрикс24 в Алматы                         |
+| `/astana/`               | внедрение amoCRM / Битрикс24 в Астане                         |
 
 У каждой страницы свой title, description, canonical и разметка schema.org (Service или Article,
 хлебные крошки, FAQPage — собирается из вопросов `<details>` на странице). Новую страницу добавьте в

@@ -7,4 +7,6 @@ COPY bitrix24 /srv/bitrix24
 COPY crm /srv/crm
 COPY whatsapp-crm /srv/whatsapp-crm
 COPY amocrm-ili-bitrix24 /srv/amocrm-ili-bitrix24
+COPY almaty /srv/almaty
+COPY astana /srv/astana
 COPY assets /srv/assets
